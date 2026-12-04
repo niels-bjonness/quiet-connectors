@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="no" data-lang="no" data-proposal="editorial">
+<html lang="no" data-lang="no">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Bedre flyt i komplekse prosjekter gir mer tid til folkene | Quiet Connectors</title>
+<title>Quiet Connectors - Niels Bjønness</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap">
 <style>
 *,*::before,*::after{box-sizing:border-box}
 
@@ -15,7 +15,6 @@
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
 
-  /* Proposal 01: Warm Editorial (We Are Human + SYPartners) */
   --bg:#FAF9F6;
   --surface:#FFFFFF;
   --surface-alt:#F2EFE9;
@@ -27,109 +26,47 @@
   --accent-fg:#FFFFFF;
   --terracotta:#A64B2A;
   --terracotta-soft:#F9EAE4;
-  --tech:#0E6B66;
-  --tech-soft:#DFF0ED;
-  --human:#A64B2A;
-  --human-soft:#F9EAE4;
-  --warn:#8C5811;
-  --warn-soft:#F7ECD8;
+
   --font-display:"Newsreader", Georgia, "Times New Roman", serif;
   --font-body:"Inter", system-ui, -apple-system, sans-serif;
   --font-mono:"IBM Plex Mono", ui-monospace, monospace;
-  --radius:12px;
+  --radius:10px;
   --pill:999px;
 }
 
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
-    --bg:#121110; --surface:#1A1917; --surface-alt:#23211E; --fg:#ECEAE4; --muted:#9E9A91; --line:#2F2D28;
-    --accent:#78C2A6; --accent-soft:#1A2C25; --accent-fg:#0C1411;
-    --terracotta:#E38B6B; --terracotta-soft:#2E1C16;
-    --tech:#4FB8AE; --tech-soft:#13302C; --human:#E38B6B; --human-soft:#2E1C16;
-    --warn:#E3B56B; --warn-soft:#2B2316;
+    --bg:#121110;
+    --surface:#1A1917;
+    --surface-alt:#23211E;
+    --fg:#ECEAE4;
+    --muted:#9E9A91;
+    --line:#2F2D28;
+    --accent:#78C2A6;
+    --accent-soft:#1A2C25;
+    --accent-fg:#0C1411;
+    --terracotta:#E38B6B;
+    --terracotta-soft:#2E1C16;
     color-scheme:dark;
   }
 }
+
 :root[data-theme="dark"]{
-  --bg:#121110; --surface:#1A1917; --surface-alt:#23211E; --fg:#ECEAE4; --muted:#9E9A91; --line:#2F2D28;
-  --accent:#78C2A6; --accent-soft:#1A2C25; --accent-fg:#0C1411;
-  --terracotta:#E38B6B; --terracotta-soft:#2E1C16;
-  --tech:#4FB8AE; --tech-soft:#13302C; --human:#E38B6B; --human-soft:#2E1C16;
-  --warn:#E3B56B; --warn-soft:#2B2316;
+  --bg:#121110;
+  --surface:#1A1917;
+  --surface-alt:#23211E;
+  --fg:#ECEAE4;
+  --muted:#9E9A91;
+  --line:#2F2D28;
+  --accent:#78C2A6;
+  --accent-soft:#1A2C25;
+  --accent-fg:#0C1411;
+  --terracotta:#E38B6B;
+  --terracotta-soft:#2E1C16;
   color-scheme:dark;
 }
 
-/* Proposal 02: Precision Product Studio (Bakken & Baeck + Work & Co) */
-:root[data-proposal="studio"]{
-  --bg:#FAFAFA;
-  --surface:#FFFFFF;
-  --surface-alt:#F1F5F9;
-  --fg:#0B0F17;
-  --muted:#475569;
-  --line:#E2E8F0;
-  --accent:#0057B8;
-  --accent-soft:#E8F1FC;
-  --accent-fg:#FFFFFF;
-  --tech:#0E6B66;
-  --tech-soft:#DFF0ED;
-  --human:#0057B8;
-  --human-soft:#E8F1FC;
-  --warn:#92400E;
-  --warn-soft:#FEF3C7;
-  --font-display:"Space Grotesk", system-ui, sans-serif;
-  --font-body:"Inter", system-ui, sans-serif;
-  --radius:6px;
-  --pill:6px;
-}
-@media (prefers-color-scheme: dark){
-  :root[data-proposal="studio"]:not([data-theme="light"]){
-    --bg:#0B0F17; --surface:#131924; --surface-alt:#1B2332; --fg:#F1F5F9; --muted:#94A3B8; --line:#263042;
-    --accent:#5B9EE8; --accent-soft:#15253B; --accent-fg:#070F1A;
-    --tech:#4FB8AE; --tech-soft:#13302C; --human:#5B9EE8; --human-soft:#15253B;
-  }
-}
-:root[data-proposal="studio"][data-theme="dark"]{
-  --bg:#0B0F17; --surface:#131924; --surface-alt:#1B2332; --fg:#F1F5F9; --muted:#94A3B8; --line:#263042;
-  --accent:#5B9EE8; --accent-soft:#15253B; --accent-fg:#070F1A;
-  --tech:#4FB8AE; --tech-soft:#13302C; --human:#5B9EE8; --human-soft:#15253B;
-}
-
-/* Proposal 03: Operational Field Manual (Palantir Forward Deployed + The Ready) */
-:root[data-proposal="field"]{
-  --bg:#F5F5F2;
-  --surface:#FCFBF8;
-  --surface-alt:#E9E7DF;
-  --fg:#14181D;
-  --muted:#4B5563;
-  --line:#CFCBC0;
-  --accent:#18222F;
-  --accent-soft:#E2E8F0;
-  --accent-fg:#FFFFFF;
-  --tech:#0F6B52;
-  --tech-soft:#DFF0EA;
-  --human:#B45309;
-  --human-soft:#FEF3C7;
-  --warn:#9A3412;
-  --warn-soft:#FFEDD5;
-  --font-display:"IBM Plex Sans", system-ui, sans-serif;
-  --font-body:"IBM Plex Sans", system-ui, sans-serif;
-  --radius:4px;
-  --pill:4px;
-}
-@media (prefers-color-scheme: dark){
-  :root[data-proposal="field"]:not([data-theme="light"]){
-    --bg:#121519; --surface:#191D23; --surface-alt:#222831; --fg:#ECEEEB; --muted:#9CA3AF; --line:#2E3540;
-    --accent:#F59E0B; --accent-soft:#2B2109; --accent-fg:#121519;
-    --tech:#34D399; --tech-soft:#122B23; --human:#FBBF24; --human-soft:#2B2109;
-  }
-}
-:root[data-proposal="field"][data-theme="dark"]{
-  --bg:#121519; --surface:#191D23; --surface-alt:#222831; --fg:#ECEEEB; --muted:#9CA3AF; --line:#2E3540;
-  --accent:#F59E0B; --accent-soft:#2B2109; --accent-fg:#121519;
-  --tech:#34D399; --tech-soft:#122B23; --human:#FBBF24; --human-soft:#2B2109;
-}
-
-/* Bilingual Toggle Visibility */
+/* Bilingual visibility rules */
 html[data-lang="no"] .lang-en{display:none!important}
 html[data-lang="en"] .lang-no{display:none!important}
 
@@ -139,22 +76,24 @@ body{
   color:var(--fg);
   font-family:var(--font-body);
   font-size:16px;
-  line-height:1.62;
+  line-height:1.68;
   overflow-x:hidden;
   transition:background .18s ease,color .18s ease;
 }
+
 [hidden]{display:none!important}
-a{color:var(--accent);text-underline-offset:2px}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{opacity:.85}
 
 .wrap{
-  max-width:860px;
+  max-width:740px;
   margin:0 auto;
-  padding-left:max(18px,env(safe-area-inset-left,0px));
-  padding-right:max(18px,env(safe-area-inset-right,0px));
-  padding-block:14px 72px;
+  padding-left:max(20px,env(safe-area-inset-left,0px));
+  padding-right:max(20px,env(safe-area-inset-right,0px));
+  padding-block:16px 80px;
 }
 
-/* Sticky Top Utility Bar */
+/* Sticky Top Editorial Bar */
 .global-bar{
   position:sticky;
   top:env(safe-area-inset-top,0px);
@@ -162,7 +101,7 @@ a{color:var(--accent);text-underline-offset:2px}
   background:var(--bg);
   border-bottom:1px solid var(--line);
   padding:12px 0;
-  margin-bottom:28px;
+  margin-bottom:32px;
   display:flex;
   flex-wrap:wrap;
   align-items:center;
@@ -172,21 +111,21 @@ a{color:var(--accent);text-underline-offset:2px}
 .brand-lockup{
   display:flex;
   flex-direction:column;
-  gap:1px;
+  gap:2px;
 }
 .brand-title{
   font-family:var(--font-display);
-  font-weight:700;
-  font-size:1.05rem;
+  font-weight:600;
+  font-size:1.12rem;
   line-height:1.2;
   color:var(--fg);
 }
 .brand-sub{
   font-family:var(--font-mono);
   font-size:.69rem;
-  letter-spacing:.05em;
+  letter-spacing:.06em;
   text-transform:uppercase;
-  color:var(--accent);
+  color:var(--muted);
 }
 .controls-cluster{
   display:flex;
@@ -194,12 +133,17 @@ a{color:var(--accent);text-underline-offset:2px}
   align-items:center;
   gap:8px;
 }
-.bar-group{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  gap:5px;
+.theme-btn{
+  font:500 .76rem/1.2 var(--font-mono);
+  padding:7px 12px;
+  border-radius:var(--pill);
+  border:1px solid var(--line);
+  background:var(--surface);
+  color:var(--fg);
+  cursor:pointer;
 }
+.theme-btn:hover{border-color:var(--accent)}
+
 .lang-seg{
   display:inline-flex;
   background:var(--surface);
@@ -208,8 +152,8 @@ a{color:var(--accent);text-underline-offset:2px}
   padding:2px;
 }
 .lang-btn{
-  font:600 .78rem/1.2 var(--font-body);
-  padding:8px 13px;
+  font:600 .76rem/1.2 var(--font-body);
+  padding:6px 12px;
   border:0;
   border-radius:var(--pill);
   background:transparent;
@@ -221,48 +165,17 @@ a{color:var(--accent);text-underline-offset:2px}
   background:var(--accent);
   color:var(--accent-fg);
 }
-.prop-label{
-  font-family:var(--font-mono);
-  font-size:.69rem;
-  text-transform:uppercase;
-  letter-spacing:.06em;
-  color:var(--muted);
-  margin-right:2px;
+button:focus-visible{
+  outline:2px solid var(--accent);
+  outline-offset:2px;
 }
-.prop-btn{
-  font:500 .76rem/1.2 var(--font-body);
-  padding:8px 11px;
-  border-radius:var(--pill);
-  border:1px solid var(--line);
-  background:var(--surface);
-  color:var(--muted);
-  cursor:pointer;
-  transition:all .15s ease;
-}
-.prop-btn:hover{border-color:var(--accent);color:var(--fg)}
-.prop-btn[aria-pressed="true"]{
-  background:var(--accent-soft);
-  border-color:var(--accent);
-  color:var(--accent);
-  font-weight:600;
-}
-.theme-btn{
-  font:500 .76rem/1.2 var(--font-body);
-  padding:8px 12px;
-  border-radius:var(--pill);
-  border:1px solid var(--line);
-  background:var(--surface);
-  color:var(--fg);
-  cursor:pointer;
-}
-.theme-btn:hover{border-color:var(--accent)}
 
-/* Hero */
+/* Hero Section */
 .hero{margin-bottom:28px}
 .kicker{
   font-family:var(--font-mono);
-  font-size:.74rem;
-  font-weight:600;
+  font-size:.73rem;
+  font-weight:500;
   letter-spacing:.08em;
   text-transform:uppercase;
   color:var(--accent);
@@ -270,86 +183,46 @@ a{color:var(--accent);text-underline-offset:2px}
 }
 .hero h1{
   font-family:var(--font-display);
-  font-weight:600;
-  font-size:clamp(2rem,4.9vw,2.85rem);
+  font-weight:500;
+  font-size:clamp(2.2rem,5vw,3rem);
   line-height:1.12;
   letter-spacing:-0.02em;
-  margin:0 0 16px;
+  margin:0 0 14px;
   text-wrap:balance;
 }
-.hero .lead-anchor{
-  font-size:1.08rem;
-  font-weight:500;
-  line-height:1.6;
-  color:var(--fg);
-  margin:0 0 12px;
-  max-width:68ch;
-}
 .hero .lead{
-  font-size:1rem;
-  line-height:1.64;
+  font-family:var(--font-display);
+  font-size:1.22rem;
+  line-height:1.5;
+  color:var(--fg);
+  margin:0 0 16px;
+  max-width:62ch;
+}
+.hero .note{
+  font-size:.94rem;
+  line-height:1.62;
   color:var(--muted);
-  margin:0 0 22px;
-  max-width:70ch;
-}
-
-/* 3-Step Conceptual Bridge Cards */
-.bridge-grid{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:12px;
-  margin-top:16px;
-}
-@media (max-width:740px){.bridge-grid{grid-template-columns:1fr}}
-.bridge-card{
   background:var(--surface);
   border:1px solid var(--line);
+  border-left:3px solid var(--accent);
   border-radius:var(--radius);
-  padding:16px 17px;
-}
-.bridge-card.active-bridge{
-  border-color:var(--accent);
-  background:var(--accent-soft);
-}
-.bridge-tag{
-  font-family:var(--font-mono);
-  font-size:.69rem;
-  font-weight:600;
-  letter-spacing:.07em;
-  text-transform:uppercase;
-  color:var(--accent);
-  margin-bottom:6px;
-}
-.bridge-card h3{
-  font-family:var(--font-display);
-  font-size:1.05rem;
-  font-weight:600;
-  margin:0 0 6px;
-  color:var(--fg);
-}
-.bridge-card p{
-  font-size:.89rem;
-  line-height:1.54;
+  padding:14px 16px;
   margin:0;
-  color:var(--muted);
-}
-.bridge-card.active-bridge p{
-  color:var(--fg);
 }
 
-/* Primary 4-Tab Bar */
+/* Primary 2-Tab Bar */
 nav.tabs{
   display:flex;
   flex-wrap:wrap;
   gap:8px;
   padding:14px 0 16px;
-  margin-bottom:28px;
+  margin-bottom:32px;
   border-top:1px solid var(--line);
   border-bottom:1px solid var(--line);
 }
 nav.tabs button{
   font:500 .88rem/1.25 var(--font-body);
-  padding:11px 16px;
+  padding:10px 18px;
   border-radius:var(--pill);
   border:1px solid var(--line);
   background:var(--surface);
@@ -364,12 +237,8 @@ nav.tabs button[aria-pressed="true"]{
   color:var(--accent-fg);
   font-weight:600;
 }
-button:focus-visible{
-  outline:2px solid var(--accent);
-  outline-offset:2px;
-}
 
-/* Content Panels */
+/* Article Content */
 @media (prefers-reduced-motion:no-preference){
   article[data-panel]{animation:fade .18s ease}
 }
@@ -377,278 +246,104 @@ button:focus-visible{
 
 article h2{
   font-family:var(--font-display);
-  font-weight:600;
-  font-size:1.5rem;
+  font-weight:500;
+  font-size:1.62rem;
   line-height:1.22;
   letter-spacing:-0.015em;
-  margin:38px 0 12px;
+  margin:42px 0 14px;
   text-wrap:balance;
 }
 article h2:first-child{margin-top:0}
 article h3{
   font-family:var(--font-display);
   font-weight:600;
-  font-size:1.12rem;
+  font-size:1.16rem;
   line-height:1.3;
-  margin:0 0 6px;
+  margin:24px 0 8px;
 }
 article p{
-  font-size:.99rem;
-  line-height:1.65;
+  font-size:1rem;
+  line-height:1.68;
   color:var(--muted);
-  margin:0 0 15px;
-  max-width:70ch;
+  margin:0 0 16px;
+  max-width:66ch;
 }
 article p.strong-lead{
-  font-size:1.12rem;
-  font-weight:500;
+  font-family:var(--font-display);
+  font-size:1.18rem;
+  font-weight:400;
+  line-height:1.55;
   color:var(--fg);
 }
 article p strong{color:var(--fg);font-weight:600}
+
 article ul,article ol{
-  padding-left:1.3em;
-  margin:0 0 18px;
-  max-width:70ch;
+  padding-left:1.35em;
+  margin:0 0 20px;
+  max-width:66ch;
 }
 article li{
   font-size:.98rem;
-  line-height:1.6;
+  line-height:1.64;
   color:var(--muted);
   margin:0 0 10px;
 }
 article li strong{color:var(--fg);font-weight:600}
 
-/* Three Pillars: Folk, ferdighet og flyt */
-.pillars-3{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:12px;
-  margin:16px 0 28px;
-}
-@media (max-width:680px){.pillars-3{grid-template-columns:1fr}}
-.pillar-card{
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-top:3px solid var(--accent);
-  border-radius:var(--radius);
-  padding:16px;
-}
-.pillar-k{
-  font-family:var(--font-mono);
-  font-size:.69rem;
-  font-weight:600;
-  text-transform:uppercase;
-  letter-spacing:.07em;
-  color:var(--accent);
-  margin-bottom:4px;
-}
-.pillar-card h3{
-  font-size:1.08rem;
-  margin-bottom:6px;
-}
-.pillar-card p{
-  font-size:.9rem;
-  line-height:1.52;
-  margin:0;
-  max-width:none;
-}
-
-/* Flow Chain */
-.flow-strip{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  gap:8px;
-  margin:20px 0 28px;
-  padding:14px 16px;
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-}
-.flow-pill{
-  font-size:.82rem;
-  font-weight:600;
-  padding:6px 12px;
-  border-radius:var(--pill);
+/* Hypothesis & Quote Callout */
+.hypothesis-box{
   background:var(--accent-soft);
-  color:var(--accent);
-}
-.flow-pill.end{
-  background:var(--accent);
-  color:var(--accent-fg);
-}
-.flow-arr{
-  color:var(--muted);
-  font-weight:600;
-}
-
-/* 3-Step Workflow */
-.steps{display:grid;gap:12px;margin:14px 0 28px}
-.step{
-  background:var(--surface);
-  border:1px solid var(--line);
+  border:1px solid var(--accent);
+  border-left:4px solid var(--accent);
   border-radius:var(--radius);
-  padding:18px;
-  display:grid;
-  grid-template-columns:32px 1fr;
-  gap:14px;
-  align-items:start;
+  padding:18px 20px;
+  margin:18px 0 22px;
 }
-.step-num{
-  width:28px;
-  height:28px;
-  border-radius:50%;
-  background:var(--accent);
-  color:var(--accent-fg);
-  font-family:var(--font-mono);
-  font-weight:600;
-  font-size:.82rem;
-  display:grid;
-  place-items:center;
-  margin-top:2px;
-}
-.step p{
-  font-size:.94rem;
-  line-height:1.56;
-  margin:0;
-  max-width:none;
-}
-
-/* Before / After Case */
-.case-grid{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:12px;
-  margin:14px 0 28px;
-}
-@media (max-width:620px){.case-grid{grid-template-columns:1fr}}
-.case-box{
-  border-radius:var(--radius);
-  padding:17px 19px;
-  border:1px solid var(--line);
-  background:var(--surface);
-}
-.case-box.after{
-  background:var(--accent-soft);
-  border-color:var(--accent);
-}
-.case-lbl{
+.hypothesis-tag{
   font-family:var(--font-mono);
   font-size:.7rem;
   font-weight:600;
   letter-spacing:.08em;
   text-transform:uppercase;
-  color:var(--muted);
-  margin:0 0 6px;
-}
-.case-box.after .case-lbl{color:var(--accent)}
-.case-box p{
-  font-size:.93rem;
-  line-height:1.56;
-  margin:0;
-  color:var(--fg);
-  max-width:none;
-}
-
-/* SVG Diagram Container */
-.fig{
-  overflow-x:auto;
-  margin:14px 0 12px;
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:16px 10px;
-}
-.fig svg{
-  display:block;
-  width:100%;
-  min-width:440px;
-  max-width:580px;
-  height:auto;
-  margin:0 auto;
-}
-.c-tech{fill:var(--tech-soft);stroke:var(--tech);stroke-width:2}
-.c-human{fill:var(--human-soft);stroke:var(--human);stroke-width:2;fill-opacity:.85}
-.t-title{font-family:var(--font-body);font-size:14.5px;font-weight:700;text-anchor:middle}
-.t-item{font-family:var(--font-body);font-size:12.5px;text-anchor:middle;fill:var(--fg)}
-.tt{fill:var(--tech)}
-.th{fill:var(--human)}
-.duo-pill{fill:var(--fg)}
-.duo-t{font-family:var(--font-body);font-size:11.5px;font-weight:600;fill:var(--bg);text-anchor:middle;dominant-baseline:central}
-.arc{fill:none;stroke-width:2.2}
-.arc-t{stroke:var(--tech)}
-.arc-h{stroke:var(--human)}
-.arc-l{font-family:var(--font-body);font-size:12px;font-weight:600;text-anchor:middle}
-.ah-t{fill:var(--tech)}
-.ah-h{fill:var(--human)}
-
-.loops{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:12px;
-  margin:0 0 28px;
-}
-@media (max-width:620px){.loops{grid-template-columns:1fr}}
-.loop{
-  border-radius:var(--radius);
-  padding:15px 17px;
-  background:var(--surface);
-  border:1px solid var(--tech);
-}
-.loop.bad{
-  border:1px dashed var(--line);
-  background:transparent;
-}
-.loop h3{
-  font-size:.98rem;
-  margin:0 0 5px;
-  color:var(--tech);
-}
-.loop.bad h3{color:var(--muted)}
-.loop p{
-  font-size:.9rem;
-  line-height:1.54;
-  margin:0;
-  color:var(--fg);
-  max-width:none;
-}
-.loop.bad p{color:var(--muted)}
-
-/* 4-Card Metrics Grid */
-.stats-4{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
-  margin:14px 0 26px;
-}
-@media (max-width:620px){.stats-4{grid-template-columns:1fr}}
-.stat{
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-top:3px solid var(--accent);
-  border-radius:var(--radius);
-  padding:16px;
-}
-.stat-n{
-  font-family:var(--font-display);
-  font-size:1.75rem;
-  font-weight:700;
   color:var(--accent);
-  line-height:1.1;
   margin-bottom:6px;
 }
-.stat p{
-  font-size:.88rem;
-  line-height:1.52;
+.hypothesis-box p{
+  font-family:var(--font-display);
+  font-size:1.15rem;
+  line-height:1.5;
+  color:var(--fg);
   margin:0;
-  color:var(--muted);
   max-width:none;
 }
 
-/* Tables & Callouts */
+.pull-quote{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-left:3px solid var(--terracotta);
+  border-radius:var(--radius);
+  padding:16px 20px;
+  margin:18px 0 22px;
+}
+.pull-quote p{
+  font-family:var(--font-display);
+  font-style:italic;
+  font-size:1.14rem;
+  line-height:1.52;
+  color:var(--fg);
+  margin:0 0 6px;
+}
+.pull-quote cite{
+  font-family:var(--font-mono);
+  font-style:normal;
+  font-size:.74rem;
+  color:var(--muted);
+}
+
+/* Tables */
 .tbl{
   overflow-x:auto;
-  margin:14px 0 24px;
+  margin:16px 0 26px;
   border:1px solid var(--line);
   border-radius:var(--radius);
   background:var(--surface);
@@ -656,13 +351,13 @@ article li strong{color:var(--fg);font-weight:600}
 table{
   border-collapse:collapse;
   width:100%;
-  font-size:.9rem;
-  line-height:1.48;
+  font-size:.91rem;
+  line-height:1.5;
 }
 th,td{
   text-align:left;
   vertical-align:top;
-  padding:11px 13px;
+  padding:12px 14px;
   border-bottom:1px solid var(--line);
 }
 th{
@@ -676,161 +371,43 @@ th{
 }
 tr:last-child td{border-bottom:0}
 
-.callout{
-  background:var(--accent-soft);
-  color:var(--fg);
-  border-left:3px solid var(--accent);
-  padding:15px 18px;
-  border-radius:var(--radius);
-  margin:18px 0 24px;
-}
-.callout p{
-  font-size:.95rem;
-  line-height:1.56;
-  color:var(--fg);
-  margin:0;
-  max-width:none;
-}
-
-/* Champions & Proposal Cards */
-.champ-grid{
-  display:grid;
-  grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:12px;
+/* Sources List */
+ol.sources{
+  padding-left:1.5em;
   margin:14px 0 28px;
 }
-@media (max-width:640px){.champ-grid{grid-template-columns:1fr}}
-.champ-card{
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:16px 18px;
-}
-.champ-role{
-  font-family:var(--font-mono);
-  font-size:.69rem;
-  font-weight:600;
-  text-transform:uppercase;
-  letter-spacing:.07em;
-  color:var(--accent);
-  margin-bottom:4px;
-}
-.champ-card p{
-  font-size:.91rem;
-  line-height:1.54;
-  margin:0;
-  max-width:none;
-}
-
-.prop-cards{
-  display:grid;
-  grid-template-columns:1fr;
-  gap:14px;
-  margin:16px 0 28px;
-}
-.prop-card{
-  background:var(--surface);
-  border:1px solid var(--line);
-  border-radius:var(--radius);
-  padding:18px 20px;
-  cursor:pointer;
-  transition:border-color .15s ease;
-}
-.prop-card:hover{border-color:var(--accent)}
-.prop-card.active-prop{
-  border:2px solid var(--accent);
-}
-.prop-head{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
+ol.sources li{
+  font-size:.89rem;
+  line-height:1.55;
   margin-bottom:8px;
 }
-.prop-sub{
-  font-family:var(--font-mono);
-  font-size:.72rem;
-  color:var(--muted);
-  margin-top:2px;
-}
-.prop-apply{
-  font:600 .78rem/1.2 var(--font-body);
-  padding:8px 14px;
-  border-radius:var(--pill);
-  border:1px solid var(--accent);
-  background:transparent;
-  color:var(--accent);
-  cursor:pointer;
-}
-.prop-card.active-prop .prop-apply{
-  background:var(--accent);
-  color:var(--accent-fg);
-}
-.prop-specs{
-  display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
-  gap:10px;
-  margin-top:12px;
-  padding-top:12px;
-  border-top:1px solid var(--line);
-}
-@media (max-width:600px){.prop-specs{grid-template-columns:1fr}}
-.spec-item b{
-  display:block;
-  font-family:var(--font-mono);
-  font-size:.68rem;
-  text-transform:uppercase;
-  letter-spacing:.06em;
-  color:var(--muted);
-  margin-bottom:2px;
-}
-.spec-item span{
-  font-size:.86rem;
-  color:var(--fg);
-  line-height:1.4;
-}
-.swatch-row{
-  display:flex;
-  align-items:center;
-  gap:6px;
-  margin-top:5px;
-}
-.swatch{
-  width:16px;
-  height:16px;
-  border-radius:50%;
-  border:1px solid rgba(128,128,128,.35);
-  display:inline-block;
-}
 
+/* Bottom Tab Switcher */
 .nav-row-bottom{
   display:flex;
   flex-wrap:wrap;
   gap:10px;
-  margin-top:28px;
+  margin-top:36px;
+  padding-top:20px;
+  border-top:1px solid var(--line);
 }
 .inline-go{
   font:500 .88rem var(--font-body);
-  padding:10px 16px;
+  padding:10px 18px;
   border-radius:var(--pill);
   border:1px solid var(--accent);
   background:var(--accent);
   color:var(--accent-fg);
   cursor:pointer;
 }
-.inline-go.secondary{
-  background:var(--surface);
-  color:var(--accent);
-}
-.inline-go:hover{opacity:.92}
+.inline-go:hover{opacity:.9}
 
 footer.foot{
   margin-top:48px;
   padding-top:18px;
   border-top:1px solid var(--line);
   font-size:.82rem;
-  line-height:1.58;
+  line-height:1.6;
   color:var(--muted);
 }
 </style>
@@ -839,460 +416,143 @@ footer.foot{
 <div class="wrap">
 
   <!-- STICKY TOPBAR -->
-  <div class="global-bar" role="region" aria-label="Brand, design proposal, color mode, and language switcher">
+  <div class="global-bar" role="region" aria-label="Dokumenttittel, fargetema og språkvelger">
     <div class="brand-lockup">
       <span class="brand-title">Quiet Connectors</span>
-      <span class="brand-sub">
-        <span class="lang-no">Prosjektstyring og arbeidsflyt</span>
-        <span class="lang-en">Project Management and Workflow</span>
-      </span>
+      <span class="brand-sub">Niels Bjønness · November 2026</span>
     </div>
 
     <div class="controls-cluster">
-      <div class="bar-group" role="group" aria-label="Visual design proposals">
-        <span class="prop-label">Design:</span>
-        <button type="button" class="prop-btn" data-set-proposal="editorial" aria-pressed="true">
-          <span class="lang-no">01. Warm Editorial</span>
-          <span class="lang-en">01. Warm Editorial</span>
-        </button>
-        <button type="button" class="prop-btn" data-set-proposal="studio" aria-pressed="false">
-          <span class="lang-no">02. Product Studio</span>
-          <span class="lang-en">02. Product Studio</span>
-        </button>
-        <button type="button" class="prop-btn" data-set-proposal="field" aria-pressed="false">
-          <span class="lang-no">03. Field Manual</span>
-          <span class="lang-en">03. Field Manual</span>
-        </button>
-      </div>
-
       <button type="button" class="theme-btn" id="themeToggle">
         <span class="lang-no">Lys / Mørk</span>
         <span class="lang-en">Light / Dark</span>
       </button>
 
-      <div class="lang-seg" role="group" aria-label="Language switcher">
+      <div class="lang-seg" role="group" aria-label="Språkvelger / Language switcher">
         <button type="button" class="lang-btn" data-set-lang="no" aria-pressed="true">Norsk</button>
         <button type="button" class="lang-btn" data-set-lang="en" aria-pressed="false">English</button>
       </div>
     </div>
   </div>
 
-  <!-- HERO & CONCEPTUAL BRIDGE -->
+  <!-- HERO -->
   <header class="hero">
     <p class="kicker">
-      <span class="lang-no">PROSJEKTSTYRING OG ARBEIDSFLYT</span>
-      <span class="lang-en">PROJECT MANAGEMENT AND WORKFLOW</span>
+      <span class="lang-no">KONSEPTUELL UTFORSKNING · ET FORSØK PÅ Å FORSTÅ ET FENOMEN</span>
+      <span class="lang-en">CONCEPTUAL EXPLORATION · AN ATTEMPT TO OBSERVE AND UNDERSTAND A PHENOMENON</span>
     </p>
-    <h1>
-      <span class="lang-no">Bedre flyt i komplekse prosjekter gir mer tid til folkene.</span>
-      <span class="lang-en">Better flow in complex projects gives more time for the people.</span>
-    </h1>
-    <p class="lead-anchor">
-      <span class="lang-no">Små og mellomstore bedrifter går ikke av seg selv. De bæres av enkeltpersoner som bryr seg dypt om kundene, kollegaene og leveransen.</span>
-      <span class="lang-en">Small and medium-sized businesses do not run themselves. They are carried by individuals who care deeply about customers, colleagues, and delivery.</span>
-    </p>
+    <h1>Quiet Connectors</h1>
     <p class="lead">
-      <span class="lang-no">I komplekse prosjekter ligger kritisk informasjon ofte spredt på tvers av e-poster, regneark og fagsystemer, noe som tvinger nøkkelpersoner til å bruke dagene på å lete etter svar og holde oversikten i hodet. Ved å koble sammen eksisterende datakilder, bygge skreddersydde arbeidsverktøy rundt måten teamet faktisk jobber på, og trene nøkkelpersoner i daglig bruk, flytter vi rutinemessig koordinering ut av hodene deres og frigjør kapasitet til å lede og ta vare på folkene sine.</span>
-      <span class="lang-en">Inside complex projects, critical information is frequently scattered across emails, spreadsheets, and disconnected systems, forcing key people to spend their days hunting for answers and holding the overview in their heads. By connecting existing data sources, building tailored workflow tools around how the team actually works, and training key people in daily use, routine coordination moves out of their heads and frees up capacity to lead and care for their team.</span>
+      <span class="lang-no">De stillferdige hverdagsheltene som, uten å bli bedt om det og utenfor rampelyset, yter det lille ekstra for lagspillere og kolleger.</span>
+      <span class="lang-en">The quiet everyday heroes who, without being asked and outside the spotlight, go the extra mile to make teammates and colleagues better.</span>
     </p>
-
-    <div class="bridge-grid" aria-label="Konseptuell sammenheng / Conceptual bridge">
-      <div class="bridge-card">
-        <div class="bridge-tag">
-          <span class="lang-no">01. Innsikten</span>
-          <span class="lang-en">01. The Observation</span>
-        </div>
-        <h3>
-          <span class="lang-no">Stille koblere holder samarbeidet samlet</span>
-          <span class="lang-en">Quiet connectors hold collaboration together</span>
-        </h3>
-        <p>
-          <span class="lang-no">Et lite antall nøkkelpersoner bærer uforholdsmessig mye av koordineringen i hverdagen. De synes sjelden på organisasjonskartet, men kolleger lener seg på dem når ting er uklart.</span>
-          <span class="lang-en">A small number of key people carry a disproportionate share of daily coordination. They rarely stand out on the org chart, yet colleagues lean on them whenever things are unclear.</span>
-        </p>
-      </div>
-
-      <div class="bridge-card">
-        <div class="bridge-tag">
-          <span class="lang-no">02. Friksjonen i prosjekter</span>
-          <span class="lang-en">02. Friction in Projects</span>
-        </div>
-        <h3>
-          <span class="lang-no">Midlertidige team mangler faste rutiner</span>
-          <span class="lang-en">Temporary teams lack established routines</span>
-        </h3>
-        <p>
-          <span class="lang-no">Når informasjon ligger spredt i filer og innbokser, blir nøkkelpersonene flaskehalser som bruker tiden sin på manuell sammenstilling i stedet for ledelse.</span>
-          <span class="lang-en">When information sits across files and inboxes, key people become bottlenecks spending their time on manual reconciliation instead of leadership.</span>
-        </p>
-      </div>
-
-      <div class="bridge-card active-bridge">
-        <div class="bridge-tag">
-          <span class="lang-no">03. Vår tilnærming</span>
-          <span class="lang-en">03. Our Approach</span>
-        </div>
-        <h3>
-          <span class="lang-no">Verktøy og trening rundt eksisterende flyt</span>
-          <span class="lang-en">Tools and training around existing flow</span>
-        </h3>
-        <p>
-          <span class="lang-no">Vi kobler eksisterende kilder, bygger konkrete verktøy tilpasset teamets rytme, og trener nøkkelpersoner i bruk slik at kapasiteten kommer tilbake til folkene.</span>
-          <span class="lang-en">We connect existing sources, build practical tools adapted to the team's rhythm, and train key people in daily use so capacity returns to leading people.</span>
-        </p>
-      </div>
-    </div>
+    <p class="note">
+      <span class="lang-no"><strong>Et åpent utgangspunkt:</strong> Dette er ikke en ferdig løsning eller noe vi nødvendigvis kan kommersialisere. Det er en utforskning av et menneskelig fenomen hentet fra idrettshistorien og nettverksforskningen, som vi ønsker å observere og forstå over tid uten å ødelegge det som gjør det ekte.</span>
+      <span class="lang-en"><strong>An open starting point:</strong> This is not a finished product or something we can necessarily commercialize. It is an exploration of a human phenomenon drawn from sports history and network research that we want to observe and understand over time, without breaking what makes it real.</span>
+    </p>
   </header>
 
-  <!-- PRIMARY 4 TABS -->
-  <nav class="tabs" aria-label="Hovedseksjoner / Main sections">
-    <button type="button" data-view="method" id="btn-method" aria-pressed="true">
-      <span class="lang-no">Prosjektstyring og arbeidsflyt</span>
-      <span class="lang-en">Project Management and Workflow</span>
+  <!-- TWO TABS: HIGHLIGHTS & FULL ARTICLE -->
+  <nav class="tabs" aria-label="Dokumentdeler / Document parts">
+    <button type="button" data-view="highlights" id="btn-highlights" aria-pressed="true">
+      <span class="lang-no">Del 1: Konseptets høydepunkter</span>
+      <span class="lang-en">Part 1: Concept Highlights</span>
     </button>
-    <button type="button" data-view="highlights" id="btn-highlights" aria-pressed="false">
-      <span class="lang-no">Quiet Connectors: Høydepunkter</span>
-      <span class="lang-en">Quiet Connectors: Highlights</span>
-    </button>
-    <button type="button" data-view="essay" id="btn-essay" aria-pressed="false">
-      <span class="lang-no">Quiet Connectors: Fullstendig essay</span>
-      <span class="lang-en">Quiet Connectors: Full Essay</span>
-    </button>
-    <button type="button" data-view="inspiration" id="btn-inspiration" aria-pressed="false">
-      <span class="lang-no">Inspirasjon og designforslag</span>
-      <span class="lang-en">Inspiration and Design Proposals</span>
+    <button type="button" data-view="article" id="btn-article" aria-pressed="false">
+      <span class="lang-no">Del 2: Fullstendig artikkel</span>
+      <span class="lang-en">Part 2: Full Article</span>
     </button>
   </nav>
 
-  <!-- ==================== TAB 1: PROSJEKTSTYRING OG ARBEIDSFLYT ==================== -->
-  <article id="method" data-panel>
+  <!-- ==================== TAB 1: CONCEPT HIGHLIGHTS ==================== -->
+  <article id="highlights" data-panel>
     <h2>
-      <span class="lang-no">Hvorfor komplekse prosjekter overbelaster nøkkelpersoner</span>
-      <span class="lang-en">Why complex projects overload key connectors</span>
+      <span class="lang-no">Konseptet i korte trekk</span>
+      <span class="lang-en">The concept in brief</span>
     </h2>
-
-    <p class="strong-lead">
-      <span class="lang-no">I et prosjekt oppstår det ofte et tomrom mellom formelle systemer og det virkelige samarbeidet. Det er bedriftens stille koblere som fyller dette tomrommet.</span>
-      <span class="lang-en">Inside a project, gaps frequently open between formal systems and real collaboration. It is a company's quiet connectors who end up filling those gaps.</span>
-    </p>
-
-    <p>
-      <span class="lang-no">Organisasjonsforskningen beskriver prosjekter som midlertidige organisasjoner der ulike fag, underleverandører og beslutningstakere settes sammen for en avgrenset periode (Lundin og Soderholm, 1995). Fordi de innarbeidede rutinene fra en fast linjeorganisasjon mangler, blir kritisk informasjon liggende spredt i ERP-systemer, tegninger, delte filområder og e-poster.</span>
-      <span class="lang-en">Organizational research describes projects as temporary organizations where disciplines, subcontractors, and decision-makers are assembled for a bounded period (Lundin and Soderholm, 1995). Because the settled routines of a permanent line organization are absent, critical information sits scattered across ERP systems, drawings, shared drives, and emails.</span>
-    </p>
-
-    <p>
-      <span class="lang-no">Globale tall fra Project Management Institute (PMI, <em>Pulse of the Profession</em>) indikerer at rundt 10% av investert prosjektkapital i snitt går tapt som følge av svak gjennomføring og uklar informasjonsflyt. Empiriske studier av over 16 000 komplekse prosjekter (Bent Flyvbjerg, Oxford) og analyser fra McKinsey peker i samme retning: når informasjon er fragmentert mellom byggherre, prosjektledelse og leverandører, oppdages avvik sent og nøkkelpersoner drukner i manuell koordinering.</span>
-      <span class="lang-en">Global figures from the Project Management Institute (PMI, <em>Pulse of the Profession</em>) indicate that roughly 10% of invested project capital is wasted on average due to weak execution and unclear information flow. Empirical studies of more than 16,000 complex projects (Bent Flyvbjerg, Oxford) and analyses by McKinsey point in the same direction: when information is fragmented across project owners, leads, and suppliers, deviations surface late and key people drown in manual coordination.</span>
-    </p>
-
-    <h2>
-      <span class="lang-no">Kjernerammeverket: Folk, ferdighet og flyt</span>
-      <span class="lang-en">Core Framework: People, Skill, and Flow</span>
-    </h2>
-    <p>
-      <span class="lang-no">Vi utforsker hvordan balansen mellom kompetanse, kapasitet og arbeidsrytme avgjør om et prosjektteam beholder oversikten uten å slite ut sine viktigste folk.</span>
-      <span class="lang-en">We explore how balancing competence, capacity, and cadence determines whether a project team keeps oversight without exhausting its most essential people.</span>
-    </p>
-
-    <div class="pillars-3">
-      <div class="pillar-card">
-        <div class="pillar-k">
-          <span class="lang-no">01 · Folk (Kapasitet)</span>
-          <span class="lang-en">01 · People (Capacity)</span>
-        </div>
-        <h3>
-          <span class="lang-no">Avlaste dem som bærer nettverket</span>
-          <span class="lang-en">Relieve those carrying the network</span>
-        </h3>
-        <p>
-          <span class="lang-no">Når nøkkelpersoner slipper å lete etter dokumenter og sammenstille status manuelt, gjenvinner de kapasitet til å lytte, støtte og lede kollegaene sine.</span>
-          <span class="lang-en">When key people no longer spend hours hunting for documents and compiling status manually, they regain capacity to listen, support, and lead their colleagues.</span>
-        </p>
-      </div>
-
-      <div class="pillar-card">
-        <div class="pillar-k">
-          <span class="lang-no">02 · Ferdighet (Kompetanse)</span>
-          <span class="lang-en">02 · Skill (Competence)</span>
-        </div>
-        <h3>
-          <span class="lang-no">Eierskap hos fagfolkene</span>
-          <span class="lang-en">Ownership with domain leads</span>
-        </h3>
-        <p>
-          <span class="lang-no">Fagfolkene kjenner prosjektet best. Vi trener dem i verktøyene i hverdagen slik at de selv vurderer tall, retter avvik og videreutvikler bruken.</span>
-          <span class="lang-en">Domain specialists know the project best. We coach them in daily use so they review figures, correct anomalies, and own the tools themselves.</span>
-        </p>
-      </div>
-
-      <div class="pillar-card">
-        <div class="pillar-k">
-          <span class="lang-no">03 · Flyt (Rytme)</span>
-          <span class="lang-en">03 · Flow (Cadence)</span>
-        </div>
-        <h3>
-          <span class="lang-no">Informasjon som kommer til overflaten</span>
-          <span class="lang-en">Information surfacing naturally</span>
-        </h3>
-        <p>
-          <span class="lang-no">Ved å koble data fra eksisterende kilder inn i én felles arbeidsflate blir endringer og hull synlige tidlig, uten at teamet må lære et stivt standardsystem.</span>
-          <span class="lang-en">By connecting data from existing sources into one shared workspace, changes and gaps become visible early without forcing the team into a rigid standard system.</span>
-        </p>
-      </div>
-    </div>
-
-    <div class="flow-strip" aria-label="Arbeidsflyt / Workflow chain">
-      <span class="flow-pill">
-        <span class="lang-no">Spredte kilder</span>
-        <span class="lang-en">Scattered sources</span>
-      </span>
-      <span class="flow-arr" aria-hidden="true">→</span>
-      <span class="flow-pill">
-        <span class="lang-no">Skreddersydd verktøy</span>
-        <span class="lang-en">Tailored tool</span>
-      </span>
-      <span class="flow-arr" aria-hidden="true">→</span>
-      <span class="flow-pill">
-        <span class="lang-no">Trening i hverdagen</span>
-        <span class="lang-en">Daily coaching</span>
-      </span>
-      <span class="flow-arr" aria-hidden="true">→</span>
-      <span class="flow-pill end">
-        <span class="lang-no">Mer tid til folkene</span>
-        <span class="lang-en">More time for people</span>
-      </span>
-    </div>
-
-    <h2>
-      <span class="lang-no">Tre steg i arbeidet vårt</span>
-      <span class="lang-en">Three Steps in Our Work</span>
-    </h2>
-
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">1</div>
-        <div>
-          <h3>
-            <span class="lang-no">Starte med folkene og koble på eksisterende kilder i bakgrunnen</span>
-            <span class="lang-en">Start with the people and connect existing sources in the background</span>
-          </h3>
-          <p>
-            <span class="lang-no">Vi setter oss ned med folkene som bærer prosjektet i hverdagen for å forstå hvordan de jobber og hvilke kilder de trenger. I bakgrunnen speiler vi data fra ERP-systemet, delte filområder og en egen prosjektinnboks inn i en felles, bedriftseid struktur uten å forstyrre pågående drift.</span>
-            <span class="lang-en">We sit down with the people carrying the project day to day to understand how they work and which sources they rely on. In the background, we mirror data from ERP systems, shared file drives, and a dedicated project inbox into a unified, company-owned structure without disrupting ongoing work.</span>
-          </p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-num">2</div>
-        <div>
-          <h3>
-            <span class="lang-no">Bygge verktøyet rundt teamets faktiske arbeidsflyt</span>
-            <span class="lang-en">Build the tool around the team's actual workflow</span>
-          </h3>
-          <p>
-            <span class="lang-no">Sammen med prosjekteier og prosjektledere bygger vi et konkret arbeidsverktøy som kobler parter, komponenter, prosesser, dokumenter og innkjøp. Slik blir både tallene og hullene i grunnlaget synlige mens avvik fortsatt er enkle å håndtere.</span>
-            <span class="lang-en">Together with the project owner and project leads, we build a practical working tool linking parties, components, processes, documents, and procurement. Both the numbers and the gaps in the foundation become visible while deviations are still manageable.</span>
-          </p>
-        </div>
-      </div>
-
-      <div class="step">
-        <div class="step-num">3</div>
-        <div>
-          <h3>
-            <span class="lang-no">Trene nøkkelpersoner for varig kapasitet</span>
-            <span class="lang-en">Train key people for lasting capacity</span>
-          </h3>
-          <p>
-            <span class="lang-no">Et verktøy skaper bare flyt når folkene bruker det naturlig i sin egen arbeidshverdag. Vi trener nøkkelpersonene tett i praktisk bruk til de eier verktøyet selv, slik at de får tilbake tid og overskudd til å lede teamet sitt.</span>
-            <span class="lang-en">A tool only creates flow when people use it naturally in their daily work. We provide hands-on coaching in practical use until key people own the tool themselves, giving them back time and bandwidth to lead their team.</span>
-          </p>
-        </div>
-      </div>
-    </div>
-
-    <h2>
-      <span class="lang-no">Anonymisert referanse: Komplekst byggeprosjekt for nye fartøy</span>
-      <span class="lang-en">Anonymized Reference Case: Complex Vessel Newbuild Project</span>
-    </h2>
-    <p>
-      <span class="lang-no">I et pågående, komplekst byggeprosjekt for nye fartøy, med et stort antall leverandører, dokumenter og bevegelige deler, gikk vi inn midt i gjennomføringen sammen med prosjekteier og prosjektleder.</span>
-      <span class="lang-en">In an ongoing, complex vessel construction project involving numerous suppliers, documents, and moving parts, we stepped in mid-execution alongside the project owner and project lead.</span>
-    </p>
-
-    <div class="case-grid">
-      <div class="case-box">
-        <div class="case-lbl">
-          <span class="lang-no">Før: Spredt data og manuell oversikt</span>
-          <span class="lang-en">Before: Scattered Data and Manual Oversight</span>
-        </div>
-        <p>
-          <span class="lang-no">Strukturert informasjon lå i ERP-systemet, mens tegninger, avtaler og avklaringer lå spredt i filsystemer og e-posttråder. Prosjektledelsen brukte mye tid på å koble trådene manuelt for å se hvor prosjektet sto og hva som gjensto.</span>
-          <span class="lang-en">Structured data sat in the ERP system, while drawings, agreements, and clarifications were scattered across file shares and email threads. Project leads spent substantial time connecting threads manually to see where the project stood and what remained.</span>
-        </p>
-      </div>
-      <div class="case-box after">
-        <div class="case-lbl">
-          <span class="lang-no">Nå: Relasjonsmodell og prosjektinnboks</span>
-          <span class="lang-en">Now: Relational Model and Project Inbox</span>
-        </div>
-        <p>
-          <span class="lang-no">Vi bygde en relasjonsdatabase som kobler komponenter, parter, prosesser og innkjøp, samt et verktøy med egen prosjektinnboks der dokumenter gjennomgås og knyttes til riktig del av prosjektet. Ledelsen og styret ser både totaler og hvor stor andel som er bundet i faktiske priser kontra estimater, og den samme grunnmuren brukes nå videre inn i driften av fartøyene.</span>
-          <span class="lang-en">We built a relational database linking components, parties, processes, and procurement, paired with a tool featuring a dedicated project inbox where documents are reviewed and connected to the right part of the project. Leadership and the board see both totals and the share backed by actual prices versus estimates, and the same central foundation is now being reused for vessel operations.</span>
-        </p>
-      </div>
-    </div>
-
-    <h2>
-      <span class="lang-no">Arbeidet har to sider</span>
-      <span class="lang-en">The Work Has Two Sides</span>
-    </h2>
-    <p>
-      <span class="lang-no">Det tekniske og det menneskelige henger tett sammen, og vi jobber med begge samtidig.</span>
-      <span class="lang-en">The technical and the human sides are tightly connected, and we work on both at the same time.</span>
-    </p>
-
-    <div class="fig">
-      <svg viewBox="0 0 640 404" role="img" aria-label="Arbeidet har to sider / The Work Has Two Sides">
-        <defs>
-          <marker id="mt" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="ah-t"/></marker>
-          <marker id="mh" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" class="ah-h"/></marker>
-        </defs>
-        <circle cx="245" cy="202" r="145" class="c-tech"/>
-        <circle cx="395" cy="202" r="145" class="c-human"/>
-        <text id="svg-tech-title" x="182" y="152" class="t-title tt">Det tekniske</text>
-        <text id="svg-tech-1" x="182" y="182" class="t-item">Samle inn</text>
-        <text id="svg-tech-2" x="182" y="202" class="t-item">Strukturere</text>
-        <text id="svg-tech-3" x="182" y="222" class="t-item">Modellere</text>
-        <text id="svg-tech-4" x="182" y="242" class="t-item">Bygge verktøy</text>
-        <text id="svg-human-title" x="458" y="152" class="t-title th">Det menneskelige</text>
-        <text id="svg-human-1" x="458" y="182" class="t-item">Forstå</text>
-        <text id="svg-human-2" x="458" y="202" class="t-item">Kommunisere</text>
-        <text id="svg-human-3" x="458" y="222" class="t-item">Tenke nytt</text>
-        <text id="svg-human-4" x="458" y="242" class="t-item">Trene</text>
-        <rect x="242" y="182" width="156" height="40" rx="20" class="duo-pill"/>
-        <text id="svg-center" x="320" y="202" class="duo-t">Teamet + Fagansvarlig</text>
-        <path d="M 172.5 76.4 Q 320 -10 467.5 76.4" class="arc arc-t" marker-end="url(#mt)"/>
-        <text id="svg-top-arc" x="320" y="20" class="arc-l tt">Bedre verktøy</text>
-        <path d="M 467.5 327.6 Q 320 414 172.5 327.6" class="arc arc-h" marker-end="url(#mh)"/>
-        <text id="svg-bottom-arc" x="320" y="398" class="arc-l th">Mer bruk og forståelse</text>
-      </svg>
-    </div>
-
-    <div class="loops">
-      <div class="loop">
-        <h3>
-          <span class="lang-no">Når begge sidene fungerer</span>
-          <span class="lang-en">When both sides work</span>
-        </h3>
-        <p>
-          <span class="lang-no">Folk tar verktøyene i bruk i hverdagen og gir tilbakemeldinger. Det gjør verktøyene bedre, og da blir det lettere for flere å bruke dem.</span>
-          <span class="lang-en">People adopt the tools in daily work and share feedback. That improves the tools, making it easier for more people across the project to use them.</span>
-        </p>
-      </div>
-      <div class="loop bad">
-        <h3>
-          <span class="lang-no">Når én side mangler</span>
-          <span class="lang-en">When one side is missing</span>
-        </h3>
-        <p>
-          <span class="lang-no">Brukes ikke verktøyene, får vi lite å forbedre dem på. Og verktøy som ikke følges opp, blir fort utdaterte og mindre nyttige.</span>
-          <span class="lang-en">If tools go unused, there is little feedback to improve them. And tools without ongoing coaching quickly become outdated and less useful.</span>
-        </p>
-      </div>
-    </div>
-
-    <h2>
-      <span class="lang-no">Fakta om prosjektverdi og nøkkelpersoner</span>
-      <span class="lang-en">Research Context on Project Value and Key Connectors</span>
-    </h2>
-
-    <div class="stats-4">
-      <div class="stat">
-        <div class="stat-n">3-5%</div>
-        <p>
-          <span class="lang-no">av de ansatte står ofte for <strong>20-35%</strong> av det verdiskapende samarbeidet, og har størst risiko for samarbeidsoverlast når koordinering skjer manuelt (Cross, Rebele og Grant, <em>HBR</em>).</span>
-          <span class="lang-en">of employees often account for <strong>20-35%</strong> of value-creating collaboration, facing high risk of overload when coordination happens manually (Cross, Rebele and Grant, <em>HBR</em>).</span>
-        </p>
-      </div>
-      <div class="stat">
-        <div class="stat-n">~10%</div>
-        <p>
-          <span class="lang-no">av all prosjektkapital går i snitt tapt på grunn av svakt gjennomført prosjektstyring og uklar informasjonsflyt (PMI, <em>Pulse of the Profession</em>).</span>
-          <span class="lang-en">of invested project capital is wasted on average due to weak project management and unclear information flow (PMI, <em>Pulse of the Profession</em>).</span>
-        </p>
-      </div>
-      <div class="stat">
-        <div class="stat-n">16 000+</div>
-        <p>
-          <span class="lang-no">prosjekter studert av Bent Flyvbjerg (Oxford, <em>How Big Things Get Done</em>) viser at komplekse prosjekter ofte sprekker på tid og budsjett når avvik oppdages sent.</span>
-          <span class="lang-en">projects studied by Bent Flyvbjerg (Oxford, <em>How Big Things Get Done</em>) show that complex projects frequently overrun time and budget when deviations surface late.</span>
-        </p>
-      </div>
-      <div class="stat">
-        <div class="stat-n">20-80%</div>
-        <p>
-          <span class="lang-no">budsjettoverskridelser forekommer jevnlig i store ingeniør- og byggeprosjekter der data er fragmentert mellom parter og systemer (McKinsey).</span>
-          <span class="lang-en">budget overruns regularly occur in large engineering and construction projects where data is fragmented across parties and systems (McKinsey).</span>
-        </p>
-      </div>
-    </div>
-
-    <div class="nav-row-bottom">
-      <button type="button" class="inline-go" data-go="highlights">
-        <span class="lang-no">Les Quiet Connectors: Høydepunkter →</span>
-        <span class="lang-en">Read Quiet Connectors: Highlights →</span>
-      </button>
-      <button type="button" class="inline-go secondary" data-go="inspiration">
-        <span class="lang-no">Se Inspirasjon og designforslag →</span>
-        <span class="lang-en">See Inspiration and Design Proposals →</span>
-      </button>
-    </div>
-  </article>
-
-  <!-- ==================== TAB 2: QUIET CONNECTORS HIGHLIGHTS ==================== -->
-  <article id="highlights" data-panel hidden>
-    <h2>
-      <span class="lang-no">Quiet Connectors: Høydepunkter</span>
-      <span class="lang-en">Quiet Connectors: Highlights</span>
-    </h2>
-
-    <div class="callout">
-      <p>
-        <span class="lang-no"><strong>Koblingen til prosjektstyring og arbeidsflyt:</strong> Quiet Connectors beskriver menneskene som stabiliserer team og holder samarbeidet oppe uten formelle titler. Prosjektmetodikken i forrige fane er måten vi praktisk avlaster disse nøkkelpersonene på, ved å flytte spredt prosjektinformasjon ut av hodene deres og over i arbeidsverktøy de trenes til å eie selv.</span>
-        <span class="lang-en"><strong>Connection to project management and workflow:</strong> Quiet Connectors describes the people who stabilize teams and hold collaboration together without formal titles. The project methodology in the previous tab is how we practically relieve these key people by moving scattered project information out of their heads and into workflow tools they are trained to own themselves.</span>
-      </p>
-    </div>
-
-    <p class="strong-lead">
-      <span class="lang-no">Menneskene som betyr mest for et teams prestasjoner er ofte usynlige på organisasjonskartet. Å avlaste og støtte dem gir ringvirkninger langt utover deres egen stillingsbeskrivelse.</span>
-      <span class="lang-en">The people who matter most to a team's performance are often invisible on the org chart. Relieving and supporting them creates ripple effects far beyond their formal job description.</span>
-    </p>
 
     <ul>
       <li>
-        <span class="lang-no"><strong>Organisasjonskartet vs. det virkelige nettverket:</strong> Hver bedrift har et formelt kart, og den har et reelt samarbeidsnettverk: hvem folk går til når ting er uklart, hvem som roer ned situasjoner, og hvem som kobler team sammen.</span>
-        <span class="lang-en"><strong>Org chart vs. real network:</strong> Every company has a formal chart, and it has a real network: who people go to when things are unclear, who steadies the room, and who connects teams.</span>
+        <span class="lang-no"><strong>Quiet connectors</strong> er de i et team som legger merke til hva kollegene trenger, bygger bro mellom grupper, roer ned stemningen når det er høyt press og gjør andre bedre, uten å bli bedt om det og uten å søke æren for det.</span>
+        <span class="lang-en"><strong>Quiet connectors</strong> are the people in a team who notice what colleagues need, bridge groups, steady the mood under pressure and make others better, without being asked and without asking for credit.</span>
       </li>
       <li>
-        <span class="lang-no"><strong>3-5% bærer 20-35% av samarbeidet:</strong> Forskning på over 300 organisasjoner viser at en liten gruppe står for opptil en tredjedel av alt verdiskapende samarbeid, og at ledere blir overrasket over minst halvparten av navnene når de ser nettverket.</span>
-        <span class="lang-en"><strong>3-5% carry 20-35% of collaboration:</strong> Research across more than 300 organizations finds that a small core accounts for up to a third of value-added collaboration, and managers are surprised by at least half the names when they see the network.</span>
+        <span class="lang-no"><strong>De er vanskelige å få øye på</strong> fordi toppledere som regel ikke vet hvem de er, arbeidet skjer mellom kolleger snarere enn oppover til ledelsen, og målingene våre fanger opp individuelle resultater og formelle titler, ikke den som gjør at andre lykkes.</span>
+        <span class="lang-en"><strong>They are hard to see</strong> because senior leaders usually do not know who they are, the work happens between colleagues rather than upward to management, and our metrics count individual output and titles, not the person who makes others succeed.</span>
       </li>
       <li>
-        <span class="lang-no"><strong>Høy risiko for utbrenthet:</strong> De samme nøkkelpersonene har ofte lavest engasjement over tid og høyest risiko for å slutte, fordi de drukner i uformell koordinering. Når én av dem slutter, mister teamet limet sitt.</span>
-        <span class="lang-en"><strong>High burnout risk:</strong> Those exact connectors often show the lowest sustained engagement and highest turnover risk because they drown in informal coordination. When one leaves, the team loses its glue.</span>
+        <span class="lang-no"><strong>Sam Walker studerte over 1 200 lag i 37 idretter</strong> og fant at de 16 mest dominante lagene gjennom tidene alle ble ledet av denne typen kaptein, ikke den største stjernen eller den høyeste stemmen.</span>
+        <span class="lang-en"><strong>Sam Walker studied 1,200+ teams across 37 sports</strong> and found that the 16 most dominant teams in history were all led by this kind of captain, not the biggest star or loudest voice.</span>
       </li>
       <li>
-        <span class="lang-no"><strong>Hypotesen vi utforsker:</strong> Å kombinere frivillig nettverksforståelse med skreddersydde arbeidsverktøy og menneskelig ledertrening kan avlaste disse nøkkelpersonene uten å ødelegge den uformelle tilliten som gjør dem verdifulle.</span>
-        <span class="lang-en"><strong>The hypothesis we are exploring:</strong> Combining opt-in network understanding with tailored workflow tools and human leadership coaching can relieve these connectors without breaking the informal trust that makes them valuable.</span>
+        <span class="lang-no"><strong>Organisasjonsnettverksanalyse (ONA) viser det samme mønsteret på arbeidsplassen:</strong> Rob Cross og kolleger fant at i snitt 3 til 5% av de ansatte står for 20 til 35% av det verdiskapende samarbeidet, at ledere blir overrasket over halvparten av navnene, og at disse nøkkelpersonene ofte er mest utsatt for overbelastning og utbrenthet.</span>
+        <span class="lang-en"><strong>Organisational network analysis (ONA) finds the same pattern at work:</strong> Rob Cross and colleagues showed that on average 3-5% of employees provide 20-35% of value-adding collaboration, managers are surprised by half the names, and these people are often the most burned out.</span>
+      </li>
+      <li>
+        <span class="lang-no"><strong>Organisasjoner hindrer dem ofte ved et uhell:</strong> når de omorganiserer rundt bokser på et kart, forfremmer de mest synlige profilene eller laster mer uformelt arbeid over på de mest hjelpsomme personene til de enten brenner ut eller slutter.</span>
+        <span class="lang-en"><strong>Organisations often block them by accident:</strong> restructuring around boxes on a chart, promoting the loudest voices, or piling more informal work onto the most helpful people until they burn out or leave.</span>
+      </li>
+      <li>
+        <span class="lang-no"><strong>Vi ønsker å utforske en måte å få øye på disse personene</strong> ved å kombinere frivillig nettverkskartlegging (ONA) og eksisterende digitale samarbeidssignaler, og deretter studere hva som skjer over tid sammen med en idrettspsykolog og en stipendiat i organisasjonspsykologi.</span>
+        <span class="lang-en"><strong>We want to explore a way to spot these people</strong> using opt-in network mapping (ONA) and existing AI/digital signals, and then study what happens over time with a sports psychologist and an organisational psychology PhD researcher.</span>
+      </li>
+      <li>
+        <span class="lang-no"><strong>Målet er ikke å endre dem eller sette dem i rampelyset.</strong> Det handler om å gi dem rom til å gjøre det de allerede gjør, på en måte som er bærekraftig, uten å ta æren for noe som bare fungerer fordi det er deres eget.</span>
+        <span class="lang-en"><strong>The goal is not to change them or put them in a spotlight.</strong> It is to make room for them to do what they already do, sustainably, without taking credit for something that only works because it is theirs.</span>
+      </li>
+      <li>
+        <span class="lang-no"><strong>Dette er en langsiktig utforskning</strong> bygget på eksisterende forskning, ikke en rask løsning eller et produkt med lovet avkastning.</span>
+        <span class="lang-en"><strong>This is a long-term exploration</strong> built on existing research, not a quick fix or a pitch with a promised return.</span>
       </li>
     </ul>
 
     <h2>
-      <span class="lang-no">Sentrale studier og funn</span>
-      <span class="lang-en">Core Research Summary</span>
+      <span class="lang-no">Vår arbeidshypotese</span>
+      <span class="lang-en">Our working hypothesis</span>
+    </h2>
+
+    <div class="hypothesis-box">
+      <div class="hypothesis-tag">
+        <span class="lang-no">Arbeidshypotese</span>
+        <span class="lang-en">Working hypothesis</span>
+      </div>
+      <p>
+        <span class="lang-no">Vi tror at det å identifisere, fange opp og ivareta atferden til quiet connectors opprettholder og styrker et teams prestasjoner over tid, fordi det bygger en sterk samarbeidskultur.</span>
+        <span class="lang-en">We believe that identifying, capturing and nurturing the behaviour of quiet connectors sustains and increases a team's performance over time, because it builds a strong collaborative culture.</span>
+      </p>
+    </div>
+
+    <p>
+      <span class="lang-no">Hvis dette stemmer, forventer vi å observere følgende over tid:</span>
+      <span class="lang-en">If this holds, we would expect to see:</span>
+    </p>
+    <ul>
+      <li>
+        <span class="lang-no">Team som beholder og beskytter sine quiet connectors holder et jevnere prestasjonsnivå når presset øker.</span>
+        <span class="lang-en">Teams that retain and protect their quiet connectors hold performance steadier when pressure rises.</span>
+      </li>
+      <li>
+        <span class="lang-no">Samarbeidet på tvers av grupper styrkes uten at ledelsen legger til nye møter eller formelle prosesser.</span>
+        <span class="lang-en">Cross-group collaboration strengthens without management adding meetings or formal processes.</span>
+      </li>
+      <li>
+        <span class="lang-no">Færre nøkkelpersoner brenner ut eller forsvinner uten forvarsel.</span>
+        <span class="lang-en">Fewer key people burn out or leave unannounced.</span>
+      </li>
+      <li>
+        <span class="lang-no">Psykologisk trygghet og uformell læring mellom kolleger øker i teamene rundt dem.</span>
+        <span class="lang-en">Psychological safety and peer-to-peer learning rise in the teams around them.</span>
+      </li>
+    </ul>
+
+    <p>
+      <span class="lang-no"><strong>Hva som vil vise at vi tar feil:</strong> Ingen målbar forskjell mellom team med og uten beskyttede quiet connectors over 12 til 24 måneder, eller at det å synliggjøre rollen fører til at den slutter å fungere fordi den blir selvbevisst eller formell.</span>
+      <span class="lang-en"><strong>What would show we are wrong:</strong> No measurable difference between teams with and without supported quiet connectors over 12-24 months, or making the role visible causes it to stop working because it becomes self-conscious or formal.</span>
+    </p>
+
+    <h2>
+      <span class="lang-no">Hva forskningen sier så langt</span>
+      <span class="lang-en">What the research says so far</span>
     </h2>
 
     <div class="tbl">
@@ -1300,75 +560,75 @@ footer.foot{
         <thead>
           <tr>
             <th><span class="lang-no">Kilde</span><span class="lang-en">Source</span></th>
-            <th><span class="lang-no">Hovedfunn</span><span class="lang-en">Core Finding</span></th>
-            <th><span class="lang-no">Betydning for arbeidet</span><span class="lang-en">Relevance to This Work</span></th>
+            <th><span class="lang-no">Hva som ble funnet</span><span class="lang-en">What they found</span></th>
+            <th><span class="lang-no">Hvorfor det betyr noe</span><span class="lang-en">Why it matters</span></th>
           </tr>
         </thead>
         <tbody>
           <tr>
-            <td><strong><a href="https://hbr.org/2016/01/collaborative-overload" target="_blank" rel="noopener">Cross, Rebele &amp; Grant</a></strong><br><em>Harvard Business Review</em> (2016)</td>
-            <td>
-              <span class="lang-no">3-5% av de ansatte står ofte for 20-35% av det verdiskapende samarbeidet, og har størst risiko for samarbeidsoverlast og utbrenthet.</span>
-              <span class="lang-en">3-5% of employees often account for 20-35% of value-added collaboration, facing the highest risk of collaborative overload and burnout.</span>
-            </td>
-            <td>
-              <span class="lang-no">Å avlaste disse nøkkelpersonene med bedre arbeidsverktøy beskytter både menneskene og leveranseevnen.</span>
-              <span class="lang-en">Relieving these connectors with practical workflow tools protects both the people and delivery capacity.</span>
-            </td>
-          </tr>
-          <tr>
             <td><strong>Sam Walker</strong><br><em>The Captain Class</em> (2017)</td>
             <td>
-              <span class="lang-no">De mest dominante lagene i idrettshistorien ble ledet av lavmælte kapteiner som gjorde utakknemlig koordineringsarbeid og skapte ro i troppen.</span>
-              <span class="lang-en">The most dominant teams in sports history were led by low-key captains who did thankless coordination work and steadied the squad.</span>
+              <span class="lang-no">Studerte over 1 200 lag i 37 idretter. De 16 mest dominante lagene delte ett trekk: en lavmælt kaptein som gjorde utakknemlig arbeid i kulissene og satte laget først.</span>
+              <span class="lang-en">Studied 1,200+ teams in 37 sports. The 16 most dominant teams shared one trait: a low-key captain doing thankless background work, putting the team first.</span>
             </td>
             <td>
-              <span class="lang-no">Viser at avgjørende lederskap i prosjekter ofte handler om å binde teamet sammen fremfor å ta størst plass.</span>
-              <span class="lang-en">Shows that decisive leadership in projects often revolves around binding the team together rather than taking center stage.</span>
-            </td>
-          </tr>
-          <tr>
-            <td><strong>Michael Lewis</strong><br><em>Moneyball</em> (2003)</td>
-            <td>
-              <span class="lang-no">Oakland A's fant undervurderte bidrag ved å se bak overfladisk statistikk, men trengte menneskelig tolkning for å bruke tallene på laget.</span>
-              <span class="lang-en">The Oakland A's identified undervalued contributions by looking past surface stats, yet needed human interpretation to apply data on the roster.</span>
-            </td>
-            <td>
-              <span class="lang-no">Datamodeller i prosjekter gir først verdi når de kobles til fagfolkenes skjønn og hverdagsrytme.</span>
-              <span class="lang-en">Data models in projects only create value when paired with domain experts' judgment and daily rhythm.</span>
+              <span class="lang-no">Den beste indikatoren på varig storhet i et lag var en kobler, ikke en superstjerne.</span>
+              <span class="lang-en">The strongest predictor of sustained greatness was a connector, not a superstar.</span>
             </td>
           </tr>
           <tr>
-            <td><strong>Amy Edmondson</strong><br><em>The Fearless Organization</em> (2018)</td>
+            <td><strong>Michael Lewis</strong><br><em>The No-Stats All-Star</em> (2009)</td>
             <td>
-              <span class="lang-no">Psykologisk trygghet gjør at team melder fra om feil, usikkerhet og avvik tidlig mens de fortsatt kan rettes.</span>
-              <span class="lang-en">Psychological safety enables teams to surface mistakes, uncertainty, and deviations early while they can still be addressed.</span>
+              <span class="lang-no">Basketballspilleren Shane Battier hadde svake individuelle tall, men når han var på banen, ble lagkameratene målbart bedre og motstanderne dårligere.</span>
+              <span class="lang-en">Basketball player Shane Battier had weak individual stats, yet when he was on court his teammates got measurably better and opponents got worse.</span>
             </td>
             <td>
-              <span class="lang-no">Når nøkkelpersoner har tid til å lytte og følge opp, styrkes åpenheten i prosjektet.</span>
-              <span class="lang-en">When key leaders have time to listen and follow up, openness grows across the project.</span>
-            </td>
-          </tr>
-          <tr>
-            <td><strong><a href="https://www.journals.uchicago.edu/doi/10.1086/421787" target="_blank" rel="noopener">Ronald S. Burt</a></strong><br><em>Structural Holes and Good Ideas</em> (2004)</td>
-            <td>
-              <span class="lang-no">Personer som bygger bro mellom grupper som ellers ikke snakker sammen, oppdager risikoer og gode løsninger langt tidligere.</span>
-              <span class="lang-en">People who bridge structural holes between disconnected groups spot risks and practical solutions much earlier.</span>
-            </td>
-            <td>
-              <span class="lang-no">Brobyggere i prosjekter trenger verktøy som gjør det enkelt å dele informasjon på tvers av fag og leverandører.</span>
-              <span class="lang-en">Bridge-builders in projects need tools that make sharing across disciplines and suppliers effortless.</span>
+              <span class="lang-no">Tradisjonell statistikk overser den som løfter hele enheten rundt seg.</span>
+              <span class="lang-en">Standard stats miss the person who lifts the unit around them.</span>
             </td>
           </tr>
           <tr>
-            <td><strong><a href="https://hbr.org/2012/04/the-new-science-of-building-great-teams" target="_blank" rel="noopener">Alex Pentland</a></strong><br><em>MIT Human Dynamics Lab / HBR</em> (2012)</td>
+            <td><strong>Swaab et al.</strong><br><em>Psychological Science</em> (2014)</td>
             <td>
-              <span class="lang-no">Hvordan folk kommuniserer på tvers av grupper forutsier teamprestasjoner bedre enn individuell dyktighet eller bakgrunn.</span>
-              <span class="lang-en">Communication patterns across groups predict team performance better than individual skill or credentials.</span>
+              <span class="lang-no">I fotball og basketball slutter mer talent å hjelpe etter et visst punkt, og for mange stjerner svekker koordineringen og lagets resultater.</span>
+              <span class="lang-en">In football and basketball, more talent stops helping past a point, and too many stars hurt coordination and team results.</span>
             </td>
             <td>
-              <span class="lang-no">Å fjerne friksjon i informasjonsflyten styrker samhandlingen i hele prosjektteamet.</span>
-              <span class="lang-en">Removing friction in information flow strengthens coordination across the entire project team.</span>
+              <span class="lang-no">Det er samspillet og koordineringen som avgjør utfallet, ikke bare å samle stjerner.</span>
+              <span class="lang-en">Coordination decides outcomes, not collecting stars.</span>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Woolley et al.</strong><br><em>Science</em> (2010)</td>
+            <td>
+              <span class="lang-no">Kollektiv intelligens i grupper henger sammen med sosial lydhørhet og lik fordeling av taletid, ikke gjennomsnittlig individuell IQ.</span>
+              <span class="lang-en">Group collective intelligence correlates with social sensitivity and equal speaking turns, not average individual IQ.</span>
+            </td>
+            <td>
+              <span class="lang-no">Hvordan mennesker lytter og gir plass betyr mer enn individuell briljans.</span>
+              <span class="lang-en">How people listen and share space matters more than individual brilliance.</span>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Alex Pentland</strong><br>MIT Human Dynamics Lab (2012)</td>
+            <td>
+              <span class="lang-no">Kommunikasjonsmønstre alene forutså teamprestasjoner bedre enn individuell dyktighet, personlighet eller innholdet i det som ble sagt.</span>
+              <span class="lang-en">Communication patterns alone predicted team performance better than individual skill, personality or content of speech.</span>
+            </td>
+            <td>
+              <span class="lang-no">Måten et team kobler seg sammen på er målbar og avgjørende.</span>
+              <span class="lang-en">The way a team connects is measurable and decisive.</span>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Rob Cross et al.</strong><br><em>Harvard Business Review</em> (2016)</td>
+            <td>
+              <span class="lang-no">I snitt står 3 til 5% av de ansatte for 20 til 35% av det verdiskapende samarbeidet, og er mest utsatt for utbrenthet og oppsigelse.</span>
+              <span class="lang-en">3-5% of employees provide 20-35% of value-adding collaboration on average, and are the most burned out and likely to leave.</span>
+            </td>
+            <td>
+              <span class="lang-no">De viktigste koblerne bærer ofte for tung last uten at ledelsen vet hvem de er.</span>
+              <span class="lang-en">The most important connectors carry too much load, invisibly.</span>
             </td>
           </tr>
         </tbody>
@@ -1376,62 +636,127 @@ footer.foot{
     </div>
 
     <h2>
-      <span class="lang-no">Walkers syv trekk og Moneyball-parallellen</span>
-      <span class="lang-en">Walker's Seven Traits and Moneyball Parallels</span>
+      <span class="lang-no">Walkers syv trekk ved disse kapteinene</span>
+      <span class="lang-en">Walker's seven traits of these captains</span>
     </h2>
     <p>
-      <span class="lang-no">I <em>The Captain Class</em> studerte Sam Walker de 16 mest dominante lagene i idrettshistorien. Kapteinene delte syv trekk som sjelden handler om store taler eller karisma:</span>
-      <span class="lang-en">In <em>The Captain Class</em>, Sam Walker studied the 16 most dominant teams in sports history. Their captains shared seven traits that rarely involve grand speeches or charisma:</span>
+      <span class="lang-no">Kapteinene på de 16 lagene Walker fant, så ikke ut som klassiske ledere. De delte syv trekk:</span>
+      <span class="lang-en">The captains of the 16 teams Walker identified did not look like textbook leaders. They shared seven traits:</span>
     </p>
     <ol>
-      <li><span class="lang-no">Ekstrem utholdenhet og fokus når presset øker.</span><span class="lang-en">Extreme doggedness and focus when pressure rises.</span></li>
-      <li><span class="lang-no">Offensiv gjennomføringskraft som utfordrer fastlåste vaner.</span><span class="lang-en">Relentless execution that challenges rigid habits.</span></li>
-      <li><span class="lang-no">Vilje til å gjøre utakknemlige koordineringsjobber i kulissene.</span><span class="lang-en">Willingness to do thankless coordination work in the shadows.</span></li>
-      <li><span class="lang-no">En lavmælt, praktisk og inkluderende kommunikasjonsstil.</span><span class="lang-en">A low-key, practical, democratic communication style.</span></li>
-      <li><span class="lang-no">Motiverer andre gjennom handling og tilstedeværelse, ikke store ord.</span><span class="lang-en">Motivates others through action and presence, not speeches.</span></li>
-      <li><span class="lang-no">Sterk faglig overbevisning og mot til å si ifra når noe skurrer.</span><span class="lang-en">Strong convictions and courage to speak up when something is off.</span></li>
-      <li><span class="lang-no">Stødig emosjonell kontroll som skaper ro i krevende faser.</span><span class="lang-en">Ironclad emotional control that steadies the team in tough phases.</span></li>
+      <li>
+        <strong><span class="lang-no">Ekstrem utholdenhet og fokus i konkurranse:</span><span class="lang-en">Extreme doggedness and focus in competition:</span></strong>
+        <span class="lang-no">De slutter aldri å jobbe, spesielt når det er tungt.</span>
+        <span class="lang-en">They never stop working, especially when things are going badly.</span>
+      </li>
+      <li>
+        <strong><span class="lang-no">Aggressiv lek som tester grensene for reglene:</span><span class="lang-en">Aggressive play that tests the limits of the rules:</span></strong>
+        <span class="lang-no">De presser standarden oppover i hverdagen.</span>
+        <span class="lang-en">They push standards upward every day.</span>
+      </li>
+      <li>
+        <strong><span class="lang-no">Vilje til å gjøre utakknemlige jobber i kulissene:</span><span class="lang-en">Willingness to do thankless jobs in the shadows:</span></strong>
+        <span class="lang-no">De tar oppvasken andre går forbi.</span>
+        <span class="lang-en">They do the unglamorous work others walk past.</span>
+      </li>
+      <li>
+        <strong><span class="lang-no">En lavmælt, praktisk og inkluderende kommunikasjonsstil:</span><span class="lang-en">A low-key, practical, and democratic communication style:</span></strong>
+        <span class="lang-no">De snakker med folk én til én fremfor å holde taler.</span>
+        <span class="lang-en">They talk to people one-on-one rather than giving speeches.</span>
+      </li>
+      <li>
+        <strong><span class="lang-no">Motiverer andre gjennom lidenskapelige ikke-verbale handlinger:</span><span class="lang-en">Motivates others with passionate non-verbal displays:</span></strong>
+        <span class="lang-no">De leder gjennom hva de gjør, ikke hva de sier.</span>
+        <span class="lang-en">They lead through what they do, not what they say.</span>
+      </li>
+      <li>
+        <strong><span class="lang-no">Sterk overbevisning og mot til å skille seg ut:</span><span class="lang-en">Strong convictions and the courage to stand apart:</span></strong>
+        <span class="lang-no">De sier ifra når gruppen er på vei i feil retning.</span>
+        <span class="lang-en">They speak up when the group is drifting the wrong way.</span>
+      </li>
+      <li>
+        <strong><span class="lang-no">Stødig emosjonell kontroll:</span><span class="lang-en">Ironclad emotional control:</span></strong>
+        <span class="lang-no">De holder hodet kaldt når alle rundt mister besinnelsen.</span>
+        <span class="lang-en">They stay steady when everyone around them loses their head.</span>
+      </li>
     </ol>
-
     <p>
-      <span class="lang-no"><strong>Moneyball-parallellen:</strong> I 2002 vant Oakland A's 103 kamper med et budsjett på 44 millioner dollar mot Yankees' 125 millioner, fordi Billy Beane og analytiker Paul DePodesta målte bidrag som tradisjonelle speidere overså. Men statistikken alene var aldri nok: Beane trengte DePodesta til å tolke tallene og koble dem til menneskene på laget. På samme måte kombinerer vi datamodellering med menneskelig forståelse og ledertrening.</span>
-      <span class="lang-en"><strong>The Moneyball parallel:</strong> In 2002, the Oakland A's won 103 games on a $44M payroll against the Yankees' $125M because Billy Beane and analyst Paul DePodesta measured contributions traditional scouts missed. Yet statistics alone were never enough: Beane needed DePodesta to interpret the numbers and connect them to the people on the roster. In the same way, we pair relational data models with human understanding and leadership coaching.</span>
+      <span class="lang-no"><strong>Viktig presisering:</strong> "Quiet" (stillferdig) beskriver hvordan de samarbeider med lagkameratene, ikke personligheten deres. Noen var innadvendte, andre var temperamentsfulle, men alle satte laget foran eget ego.</span>
+      <span class="lang-en"><strong>Note:</strong> "Quiet" describes how they work with teammates, not their personality. Some were introverts; some were fiery. None put themselves first.</span>
     </p>
 
-    <div class="callout">
+    <h2>
+      <span class="lang-no">Hvordan Moneyball faktisk fungerte, og koblingen til nettverk</span>
+      <span class="lang-en">How Moneyball actually worked, and how it relates to ONA</span>
+    </h2>
+    <p>
+      <span class="lang-no"><em>Moneyball</em> (Michael Lewis, 2003) er kjent som en historie om statistikk, men i praksis handlet det om å korrigere hvordan menneskelige bidrag ble verdsatt. I 2002 vant Oakland Athletics 103 kamper med et lønnsbudsjett på 44 millioner dollar mot New York Yankees' 125 millioner. Det avgjørende verktøyet var ikke kompliserte algoritmer, men en enkel lineær regresjon bygget av Paul DePodesta som viste hvilke hendelser på banen som faktisk skapte poeng.</span>
+      <span class="lang-en"><em>Moneyball</em> (Michael Lewis, 2003) is famous as a story about statistics, but in practice it was about correcting how human contributions were valued. In 2002, the Oakland Athletics won 103 games on a $44M payroll against the New York Yankees' $125M. The key tool was not complex algorithms, but a simple linear regression built by Paul DePodesta showing which events on the field actually produced runs.</span>
+    </p>
+    <p>
+      <span class="lang-no">Den gangen betalte baseball-lag for synlige egenskaper (hjemmeløp og fart) og undervurderte spillere som rett og slett kom seg på base. Seks år senere skrev Michael Lewis artikkelen "The No-Stats All-Star" om basketballspilleren Shane Battier, som var skrittet videre: Battiers bidrag var ikke en undervurdert individuell statistikk, men en <strong>relasjonell effekt</strong>.</span>
+      <span class="lang-en">Baseball teams at the time paid for visible traits (home runs and speed) and undervalued players who simply got on base. Six years later, Michael Lewis wrote "The No-Stats All-Star" about basketball player Shane Battier, which took the idea one step further: Battier's contribution was not an undervalued individual stat, but a <strong>relational effect</strong>.</span>
+    </p>
+
+    <div class="pull-quote">
       <p>
-        <span class="lang-no"><strong>Åpne spørsmål vi utforsker:</strong> Hvordan kan vi best kombinere frivillig nettverksforståelse, skreddersydde arbeidsverktøy og personlig oppfølging slik at nøkkelpersoner i prosjekter gjenvinner tid og overskudd til folkene sine?</span>
-        <span class="lang-en"><strong>Open questions we are exploring:</strong> How can we best combine opt-in network understanding, tailored workflow tools, and personal coaching so key connectors inside projects regain time and bandwidth for their people?</span>
+        <span class="lang-no">"Når han er på banen, blir lagkameratene hans bedre, ofte mye bedre, og motstanderne hans blir dårligere."</span>
+        <span class="lang-en">"When he is on the court, his teammates get better, often a lot better, and his opponents get worse."</span>
       </p>
+      <cite>Michael Lewis, The No-Stats All-Star (New York Times Magazine, 2009)</cite>
     </div>
 
+    <p>
+      <span class="lang-no"><strong>Koblingen til ONA (Organisational Network Analysis):</strong> Det er nøyaktig det samme skiftet i arbeidslivet. Tradisjonelle målinger teller hva én person leverer alene. Nettverksanalyse ser hvem som gjør alle rundt seg bedre: hvem folk spør om råd, hvem som kobler avdelinger som ellers ikke snakker sammen, og hvem som roer ned situasjoner.</span>
+      <span class="lang-en"><strong>How Moneyball relates to ONA:</strong> That is the exact shift in workplaces. Traditional metrics count what one person produces alone. ONA looks at who makes everyone around them better: who people ask for help, who bridges groups that would not otherwise talk, and who steadies situations.</span>
+    </p>
+
+    <h2>
+      <span class="lang-no">Åpne spørsmål vi utforsker med fagfeller</span>
+      <span class="lang-en">Open questions for peers</span>
+    </h2>
+    <ul>
+      <li>
+        <span class="lang-no">Hva er de minste og mest respektfulle signalene som fanger opp quiet connectors uten at det føles som overvåking?</span>
+        <span class="lang-en">What are the lightest, most respectful signals that capture quiet connectors without feeling like surveillance?</span>
+      </li>
+      <li>
+        <span class="lang-no">Hvordan støtter man en quiet connector uten å ødelegge den uformelle tilliten som gjør vedkommende verdifull i utgangspunktet?</span>
+        <span class="lang-en">How do you support a quiet connector without breaking the informal trust that makes them valuable in the first place?</span>
+      </li>
+      <li>
+        <span class="lang-no">Hva skiller en stille kobler som løfter hele teamet fra en uformell flaskehals som holder informasjon for seg selv?</span>
+        <span class="lang-en">What separates a quiet connector who lifts the team from a bottleneck who hoards information?</span>
+      </li>
+      <li>
+        <span class="lang-no">Hvordan bør en 12 til 24 måneders observasjonsstudie utformes slik at vi faktisk kan se om hypotesen stemmer eller tar feil?</span>
+        <span class="lang-en">How should a 12-24 month longitudinal study be designed so we can genuinely test whether the hypothesis holds or fails?</span>
+      </li>
+    </ul>
+
     <div class="nav-row-bottom">
-      <button type="button" class="inline-go" data-go="essay">
-        <span class="lang-no">Les Quiet Connectors: Fullstendig essay →</span>
-        <span class="lang-en">Read Quiet Connectors: Full Essay →</span>
-      </button>
-      <button type="button" class="inline-go secondary" data-go="method">
-        <span class="lang-no">← Tilbake til Prosjektstyring og arbeidsflyt</span>
-        <span class="lang-en">← Back to Project Management and Workflow</span>
+      <button type="button" class="inline-go" data-go="article">
+        <span class="lang-no">Les Del 2: Fullstendig artikkel →</span>
+        <span class="lang-en">Read Part 2: Full Article →</span>
       </button>
     </div>
   </article>
 
-  <!-- ==================== TAB 3: QUIET CONNECTORS FULL ESSAY ==================== -->
-  <article id="essay" data-panel hidden>
+  <!-- ==================== TAB 2: FULL ARTICLE ==================== -->
+  <article id="article" data-panel hidden>
     <h2>
-      <span class="lang-no">Quiet Connectors: Fullstendig essay</span>
-      <span class="lang-en">Quiet Connectors: Full Essay</span>
+      <span class="lang-no">Quiet Connectors: Fullstendig artikkel</span>
+      <span class="lang-en">Quiet Connectors: Full Article</span>
     </h2>
 
     <p class="strong-lead">
-      <span class="lang-no">Hver bedrift har et organisasjonskart. Den har også et virkelig nettverk: hvem folk går til når ting er uklart, hvem som roer ned rommet, og hvem som kobler team sammen. De to kartene stemmer sjelden overens.</span>
-      <span class="lang-en">Every company has an org chart. It also has a real network: who people go to when things are unclear, who steadies the room, and who connects teams. Those two maps rarely match.</span>
+      <span class="lang-no">Hver organisasjon har et organisasjonskart. Den har også et virkelig nettverk: hvem folk går til når ting er uklart, hvem som roer ned rommet, og hvem som kobler team sammen. De to kartene stemmer sjelden overens.</span>
+      <span class="lang-en">Every organisation has an org chart. It also has a real network: who people go to when things are unclear, who steadies the room, and who connects teams. Those two maps rarely match.</span>
     </p>
 
     <p>
-      <span class="lang-no">Når de ikke stemmer overens, gjør bedrifter stille feil. De forfremmer den som snakker høyest og mister personen som holdt leveransen sammen. De omorganiserer rundt bokser på en slide og bryter de uformelle broene som faktisk fikk arbeidet gjort. De kjøper ny programvare og opplæring til alle, når det å avlaste og støtte fem nøkkelpersoner ville løftet femti.</span>
-      <span class="lang-en">When they do not match, companies make quiet mistakes. They promote the loudest person and lose the one who held delivery together. They restructure around boxes on a slide and break the informal bridges that actually got work done. They buy software and training for everyone, when relieving and supporting five key people would lift fifty.</span>
+      <span class="lang-no">Når de ikke stemmer overens, gjør organisasjoner stille feil. De forfremmer den som snakker høyest og mister personen som holdt leveransen sammen. De omorganiserer rundt bokser på en slide og bryter de uformelle broene som faktisk fikk arbeidet gjort. De kjøper opplæring til alle, når det å støtte og verne om fem nøkkelpersoner ville løftet femti.</span>
+      <span class="lang-en">When they do not match, organisations make quiet mistakes. They promote the loudest person and lose the one who held delivery together. They restructure around boxes on a slide and break the informal bridges that actually got work done. They buy training for everyone, when supporting five key people would lift fifty.</span>
     </p>
 
     <h2>
@@ -1439,21 +764,43 @@ footer.foot{
       <span class="lang-en">A captain the team leaned on</span>
     </h2>
     <p>
-      <span class="lang-no">Mellom 2008 og 2012 spilte Barcelona noe av den beste fotballen verden har sett. Messi, Xavi og Iniesta fikk overskriftene, mens kapteinen var Carles Puyol. Puyol var ikke den mest teknisk begavede spilleren på banen, og han holdt sjelden store taler. Han var den som gikk bort til Gerard Pique midt i en kamp og ba ham konsentrere seg, tok en lighter kastet fra tribunen ut av hånden hans så han ikke skulle klage til dommeren, og trådte til side under Champions League-utdelingen slik at Eric Abidal kunne løfte trofeet først. Xavi kalte ham senere lagets skytsengel.</span>
-      <span class="lang-en">Between 2008 and 2012, Barcelona played some of the best football anyone has seen. Messi, Xavi, and Iniesta got the headlines, while their captain was Carles Puyol. Puyol was not the most gifted player on the pitch, and he did not give grand speeches. He was the one who walked up to Gerard Pique in the middle of a match and told him to concentrate, took a lighter thrown from the crowd out of Pique's hand so he would not complain to the referee, and stepped aside when the Champions League trophy was handed over so Eric Abidal could lift it first. Xavi later called him the team's guardian angel.</span>
+      <span class="lang-no">Mellom 2008 og 2012 spilte Barcelona noe av den beste fotballen verden har sett. Messi, Xavi og Iniesta fikk overskriftene, mens kapteinen var Carles Puyol. Puyol var ikke den mest teknisk begavede spilleren på banen, og han holdt sjelden store taler. Han var den som gikk bort til Gerard Piqué midt i en kamp og ba ham konsentrere seg, tok en lighter kastet fra tribunen ut av hånden hans så han ikke skulle klage til dommeren, og trådte til side under Champions League-utdelingen i 2011 slik at Eric Abidal, som nettopp var kommet tilbake etter kreftoperasjon, kunne løfte trofeet først. Xavi kalte ham senere lagets skytsengel.</span>
+      <span class="lang-en">Between 2008 and 2012, Barcelona played some of the best football anyone has seen. Messi, Xavi and Iniesta got the headlines, while their captain was Carles Puyol. Puyol was not the most gifted player on the pitch, and he did not give grand speeches. He was the one who walked up to Gerard Piqué in the middle of a match and told him to concentrate, took a lighter thrown from the crowd out of Piqué's hand so he would not complain to the referee, and stepped aside when the 2011 Champions League trophy was handed over so Eric Abidal, just back from cancer surgery, could lift it first. Xavi later called him the team's guardian angel.</span>
     </p>
     <p>
-      <span class="lang-no">De fleste prosjekter og bedrifter har slike mennesker. Ofte vet ikke toppledelsen hvem de er før de blir utbrente eller slutter.</span>
-      <span class="lang-en">Most projects and companies have someone like that. Often, senior leadership does not know who they are until they burn out or leave.</span>
+      <span class="lang-no">De fleste bedrifter har slike mennesker. Ofte vet ikke toppledelsen hvem de er før de blir utbrente eller slutter.</span>
+      <span class="lang-en">Most companies have someone like that. Often, senior leadership does not know who they are until they burn out or leave.</span>
     </p>
 
     <h2>
-      <span class="lang-no">Daglig leder og prosjekteier som "General Manager"</span>
-      <span class="lang-en">The CEO or Project Owner as General Manager</span>
+      <span class="lang-no">Hva idretten har funnet</span>
+      <span class="lang-en">What sport has found</span>
     </h2>
     <p>
-      <span class="lang-no">I amerikansk idrett skilles det tydelig mellom treneren (coach) og sportsdirektøren (general manager). Treneren jobber med taktikk og prestasjon på banen. Sportsdirektøren ser hele troppen: hvordan brikkene passer sammen, hvem som bærer for tung last, og hvor det mangler støtte. Det meste av lederutvikling i næringslivet er coaching, mens nesten ingen sitter i sportsdirektørens stol og ser hele samarbeidsnettverket.</span>
-      <span class="lang-en">American sport makes a clear distinction between the coach and the general manager. The coach works on tactics and day-to-day execution. The general manager looks at the whole squad: how the pieces fit together, who is carrying too heavy a load, and where support is missing. Most leadership work in business is coaching, while almost nobody sits in the general manager's chair looking at the whole collaboration network.</span>
+      <span class="lang-no">I <em>The Captain Class</em> (2017) studerte Sam Walker mer enn 1 200 lag på tvers av 37 idretter for å finne de 16 mest dominante lagene i idrettshistorien, blant dem Bill Russells Boston Celtics, New Zealands All Blacks og Barcelonas gullgenerasjon. Det énkle trekket alle disse 16 lagene delte, var ikke den beste treneren eller den største superstjernen. Det var en spesiell type kaptein: en person som satte laget først, gjorde utakknemlige jobber i kulissene, kommuniserte lavmælt og personlig, og holdt hele troppen samlet når presset var som størst.</span>
+      <span class="lang-en">In <em>The Captain Class</em> (2017), Sam Walker examined more than 1,200 teams across 37 sports to identify the 16 most dominant dynasties in sports history, including Bill Russell's Boston Celtics, New Zealand's All Blacks and Barcelona's golden generation. The single factor all 16 teams shared was not the best coach or the biggest superstar. It was a specific kind of captain: someone who put the team first, did thankless jobs in the shadows, communicated quietly and personally, and held the squad together when pressure peaked.</span>
+    </p>
+    <p>
+      <span class="lang-no"><em>Moneyball</em> (Michael Lewis, 2003) og oppfølgeren <em>The No-Stats All-Star</em> (2009) kom til samme innsikt fra en annen vinkel. Oakland Athletics så bak de tradisjonelle stjernetallene for å finne spillere som skapte verdi for laget uten å bli lagt merke til. Med basketballspilleren Shane Battier gikk ideen enda lenger: Battiers bidrag var ikke synlig på hans egen statistikklinje, men viste seg i at alle lagkameratene spilte bedre når han var på banen.</span>
+      <span class="lang-en"><em>Moneyball</em> (Michael Lewis, 2003) and its follow-up <em>The No-Stats All-Star</em> (2009) arrived at the same insight from another angle. The Oakland Athletics looked past traditional star stats to find players who created value without being noticed. With basketball player Shane Battier, the idea went further: Battier's contribution did not show up on his own stat line, but appeared in the fact that every teammate played better when he was on the floor.</span>
+    </p>
+
+    <h2>
+      <span class="lang-no">Sportsdirektøren bestemmer hvem som er på laget</span>
+      <span class="lang-en">The general manager decides who is on the team</span>
+    </h2>
+    <p>
+      <span class="lang-no">I amerikansk idrett skilles det tydelig mellom treneren (coach) og sportsdirektøren (general manager). Treneren jobber med taktikk og prestasjoner på banen fra uke til uke. Sportsdirektøren ser hele troppen: hvordan brikkene passer sammen, hvem som bærer for tung last, og hvor det mangler støtte. Det meste av lederutvikling i næringslivet er coaching, mens nesten ingen sitter i sportsdirektørens stol og ser på hele samarbeidsnettverket.</span>
+      <span class="lang-en">American sport makes a clear distinction between the coach and the general manager. The coach works on tactics and day-to-day performance on the field. The general manager looks at the whole squad: how the pieces fit together, who is carrying too heavy a load, and where support is missing. Most leadership work in business is coaching, while almost nobody sits in the general manager's chair looking at the whole collaboration network.</span>
+    </p>
+
+    <h2>
+      <span class="lang-no">Hva bedrifter har funnet</span>
+      <span class="lang-en">What companies have found</span>
+    </h2>
+    <p>
+      <span class="lang-no">Forskning innen organisasjonsnettverksanalyse (ONA) ledet av Rob Cross på tvers av over 300 organisasjoner viser det samme bildet i arbeidslivet. I snitt står 3 til 5% av de ansatte for 20 til 35% av det verdiskapende samarbeidet, gjennom roller som sentrale koblere, brobyggere mellom avdelinger og energigivere. Når ledere får se nettverkskartet for sin egen organisasjon, blir de i snitt overrasket over minst halvparten av navnene.</span>
+      <span class="lang-en">Research in organisational network analysis (ONA) led by Rob Cross across more than 300 organisations shows the same picture at work. On average, 3-5% of employees provide 20-35% of value-adding collaboration, through roles such as central connectors, boundary spanners and energisers. When executives see the network map of their own organisation, they are surprised by at least half the names on average.</span>
     </p>
 
     <div class="tbl">
@@ -1462,7 +809,7 @@ footer.foot{
           <tr>
             <th><span class="lang-no">Dimensjon</span><span class="lang-en">Dimension</span></th>
             <th><span class="lang-no">Idrett</span><span class="lang-en">Sport</span></th>
-            <th><span class="lang-no">Bedrifter og prosjekter</span><span class="lang-en">Companies and Projects</span></th>
+            <th><span class="lang-no">Bedrifter</span><span class="lang-en">Companies</span></th>
           </tr>
         </thead>
         <tbody>
@@ -1479,287 +826,154 @@ footer.foot{
           <tr>
             <td><span class="lang-no">Hva som måles</span><span class="lang-en">What gets measured</span></td>
             <td><span class="lang-no">Mål, poeng, individuell statistikk</span><span class="lang-en">Goals, points, individual stats</span></td>
-            <td><span class="lang-no">Timer, budsjettlinjer, titler på kartet</span><span class="lang-en">Hours, budget lines, titles on the org chart</span></td>
+            <td><span class="lang-no">Timer, salgstall, titler på kartet</span><span class="lang-en">Hours, sales numbers, titles on the org chart</span></td>
           </tr>
           <tr>
             <td><span class="lang-no">Når de forsvinner</span><span class="lang-en">When they leave</span></td>
             <td><span class="lang-no">En seiersrekke tar slutt</span><span class="lang-en">A winning streak ends</span></td>
-            <td><span class="lang-no">Prosjektet stopper opp uten at noen ser hvorfor</span><span class="lang-en">A project stalls and nobody sees why</span></td>
+            <td><span class="lang-no">Leveransen stopper opp uten at noen ser hvorfor</span><span class="lang-en">Delivery stalls and nobody sees why</span></td>
           </tr>
         </tbody>
       </table>
     </div>
 
+    <p>
+      <span class="lang-no">Forskning ved University of Missouri har også vist hvordan uformelt lederskap fungerer: i motsetning til en formell tittel som tildeles ovenfra, blir uformell innflytelse kontinuerlig gitt og bekreftet av kolleger gjennom daglig hjelpsomhet og pålitelighet. Og i boken <em>Who Is Government?</em> (2025) dokumenterer Michael Lewis hvordan offentlige institusjoner ofte holdes oppe av nettopp slike lavmælte fagpersoner som løser komplekse problemer uten oppmerksomhet.</span>
+      <span class="lang-en">Research at the University of Missouri has also shown how informal leadership works: unlike a formal title granted from above, informal influence is continually granted and renewed by peers through everyday helpfulness and reliability. And in <em>Who Is Government?</em> (2025), Michael Lewis documents how public institutions are often held together by exactly these low-key specialists solving complex problems out of sight.</span>
+    </p>
+
     <h2>
-      <span class="lang-no">Tre steg for organisatorisk oppdagelse og støtte</span>
-      <span class="lang-en">Three-Step Organizational Discovery Approach</span>
+      <span class="lang-no">Hvorfor samarbeid kan bety mer enn individuelt talent</span>
+      <span class="lang-en">Why collaboration may matter more than talent</span>
+    </h2>
+    <p>
+      <span class="lang-no">Flere uavhengige studier peker på at kvaliteten på samspillet betyr mer enn summen av individuelle ferdigheter. Swaab et al. (2014) fant i studier av fotball-VM og NBA-basketball at mer individuelt talent gir bedre resultater opp til et visst punkt, men at for mange stjerner på samme lag svekker koordineringen og gir dårligere resultater.</span>
+      <span class="lang-en">Several independent studies suggest that the quality of interaction matters more than the sum of individual skills. Swaab et al. (2014) found in studies of World Cup football and NBA basketball that more individual talent improves results up to a point, after which too many stars hurt coordination and lower team performance.</span>
+    </p>
+    <p>
+      <span class="lang-no">Woolley et al. (<em>Science</em>, 2010) viste at gruppers kollektive intelligens ikke korrelerer med gjennomsnittlig IQ hos medlemmene, men med sosial lydhørhet og hvor jevnt taletiden fordeles. Alex Pentland ved MIT Human Dynamics Lab (2012) fant tilsvarende at kommunikasjonsmønstre på tvers av grupper forutsier teamprestasjoner bedre enn individuell dyktighet eller personlighet, og idrettsanalytikere som Gain Line Analytics har vist hvordan samspillsforbindelser mellom spillere forklarer langsiktig suksess i lagidrett.</span>
+      <span class="lang-en">Woolley et al. (<em>Science</em>, 2010) showed that a group's collective intelligence does not correlate with the average IQ of its members, but with social sensitivity and how evenly speaking turns are distributed. Alex Pentland at MIT's Human Dynamics Lab (2012) similarly found that communication patterns across groups predict team performance better than individual skill or personality, and sports analysts such as Gain Line Analytics have shown how cohesion connections between players explain long-term team success.</span>
+    </p>
+
+    <h2>
+      <span class="lang-no">Vår arbeidshypotese og hva vi er nysgjerrige på</span>
+      <span class="lang-en">Our working hypothesis and what we are curious about</span>
+    </h2>
+    <p>
+      <span class="lang-no">Vår hypotese er at det å identifisere, fange opp og ivareta atferden til quiet connectors opprettholder og styrker et teams prestasjoner over tid, fordi det bygger en sterk samarbeidskultur. Vi er særlig nysgjerrige på hvordan slike personer kan støttes i det stille uten at rollen blir formalisert, overbelastet eller mister sin uformelle kraft.</span>
+      <span class="lang-en">Our hypothesis is that identifying, capturing and nurturing the behaviour of quiet connectors sustains and increases a team's performance over time, because it builds a strong collaborative culture. We are particularly curious about how such people can be quietly supported without the role becoming formalised, overloaded, or losing its informal power.</span>
+    </p>
+
+    <h2>
+      <span class="lang-no">Hvordan vi ser for oss å utforske dette</span>
+      <span class="lang-en">How we would work</span>
     </h2>
     <ol>
       <li>
-        <strong><span class="lang-no">Frivillig ONA-kartlegging (Organizational Network Analysis):</span><span class="lang-en">Opt-in ONA mapping (Organizational Network Analysis):</span></strong>
-        <span class="lang-no">Vi kombinerer korte, frivillige nettverksspørsmål med eksisterende prosjektdata for å se hvor informasjon og avklaringer faktisk flyter, uten å lese private meldinger eller bruke følelsesgjenkjenning (som EU AI Act forbyr på arbeidsplassen).</span>
-        <span class="lang-en">We combine brief, opt-in network questions with existing project data to see where information and clarifications actually flow, without reading private messages or using emotion recognition (which the EU AI Act prohibits in the workplace).</span>
+        <strong><span class="lang-no">1. Kartlegge skånsomt:</span><span class="lang-en">1. Map carefully:</span></strong>
+        <span class="lang-no">Kombinere frivillige nettverksspørsmål (ONA) med eksisterende digitale samarbeidssignaler på aggregert nivå, uten å lese innholdet i private meldinger og uten følelsesgjenkjenning på arbeidsplassen (som er forbudt under EU AI Act).</span>
+        <span class="lang-en">Combine opt-in network questions (ONA) with existing digital collaboration signals at an aggregate level, without reading the content of private messages and without workplace emotion recognition (which is prohibited under the EU AI Act).</span>
       </li>
       <li>
-        <strong><span class="lang-no">Kontinuerlig lytting og arbeidsverktøy:</span><span class="lang-en">Continuous listening and workflow tools:</span></strong>
-        <span class="lang-no">Tall viser hvor nøkkelpersonene sitter, men samtaler avslører hva som tapper dem for tid. Vi bygger skreddersydde verktøy rundt arbeidsflyten deres slik at de slipper manuelt letearbeid og dobbeltføring.</span>
-        <span class="lang-en">Numbers show where connectors sit, while conversations reveal what drains their time. We build tailored tools around their workflow so they no longer spend hours searching and reconciling spreadsheets.</span>
+        <strong><span class="lang-no">2. Forstå over tid:</span><span class="lang-en">2. Understand over time:</span></strong>
+        <span class="lang-no">Sammen med en idrettspsykolog og en stipendiat i organisasjonspsykologi følge team over 12 til 24 måneder for å forstå hva som faktisk skjer i hverdagen, hva som tappes av energi, og hva som gir næring til samarbeidet.</span>
+        <span class="lang-en">Work alongside a sports psychologist and an organisational psychology PhD researcher to follow teams over 12-24 months to understand what actually happens day to day, what drains energy, and what sustains collaboration.</span>
       </li>
       <li>
-        <strong><span class="lang-no">Menneskelig coaching fremfor mekaniske dashbord:</span><span class="lang-en">Human coaching rather than mechanical dashboards:</span></strong>
-        <span class="lang-no">Forskning på "coaching ripple effect" (<a href="https://ses.library.usyd.edu.au/handle/2123/9387" target="_blank" rel="noopener">O'Connor &amp; Cavanagh</a>) tyder på at når sentrale ledere trenes og avlastes, sprer forbedringen i tydelighet og overskudd seg videre til kollegaene rundt dem.</span>
-        <span class="lang-en">Research on the "coaching ripple effect" (<a href="https://ses.library.usyd.edu.au/handle/2123/9387" target="_blank" rel="noopener">O'Connor &amp; Cavanagh</a>) suggests that when central leaders are coached and relieved, gains in clarity and bandwidth ripple outward to the colleagues connected to them.</span>
+        <strong><span class="lang-no">3. Verne og styrke:</span><span class="lang-en">3. Protect and strengthen:</span></strong>
+        <span class="lang-no">Forskning på "coaching ripple effect" (O'Connor &amp; Cavanagh, 2013) og nyere studier (Giamos et al., 2024) tyder på at når sentrale personer i et nettverk får støtte og avlastning, sprer forbedringen seg til kollegene rundt dem. Samtidig viser MITs AI-studie (2025) at bare 5% av AI-piloter gir målbar forretningseffekt nettopp fordi teknologien innføres uten forståelse for hvordan menneskene faktisk samarbeider.</span>
+        <span class="lang-en">Research on the "coaching ripple effect" (O'Connor &amp; Cavanagh, 2013) and recent studies (Giamos et al., 2024) suggest that when central people in a network receive support and relief, the improvement ripples outward to the colleagues around them. Meanwhile, MIT's 2025 AI study shows that only 5% of AI pilots deliver measurable business impact precisely because tools are introduced without understanding how people actually collaborate.</span>
       </li>
     </ol>
 
     <h2>
-      <span class="lang-no">Etiske hensyn og risikoer vi tar på alvor</span>
-      <span class="lang-en">Ethical Considerations and Risks</span>
+      <span class="lang-no">Å lære fra idretten er ikke nytt</span>
+      <span class="lang-en">Learning from sport is not new</span>
+    </h2>
+    <p>
+      <span class="lang-no">I Norge har miljøer som Operators bygget bro mellom toppidrett og næringsliv i flere tiår, blant annet med erfaringer fra alpinkulturen rundt Attacking Vikings og utøvere som Kjetil Jansrud. Lærdommen derfra er at varige prestasjoner ikke kommer fra enkeltstående heltedåder, men fra en kultur der folk gjør hverandre bedre på trening hver eneste dag.</span>
+      <span class="lang-en">In Norway, groups such as Operators have bridged elite sport and business for decades, drawing on lessons from the alpine skiing culture of the Attacking Vikings and athletes like Kjetil Jansrud. The core lesson is that sustained performance does not come from isolated heroics, but from a culture where people make each other better in daily practice.</span>
+    </p>
+
+    <h2>
+      <span class="lang-no">Risikoer vi tar på alvor</span>
+      <span class="lang-en">Risks we take seriously</span>
     </h2>
     <ul>
       <li>
-        <strong><span class="lang-no">Personvern og åpenhet:</span><span class="lang-en">Privacy and transparency:</span></strong>
-        <span class="lang-no">Frivillig deltakelse, tydelige grenser for hva som aldri samles inn, og åpen deling av innsikt med teamet er ufravikelig.</span>
-        <span class="lang-en">Opt-in participation, clear boundaries on what is never collected, and sharing findings openly with the team are non-negotiable.</span>
+        <strong><span class="lang-no">Overbelastning:</span><span class="lang-en">Overload:</span></strong>
+        <span class="lang-no">Å identifisere de mest hjelpsomme personene og gi dem enda mer ansvar gjør vondt verre. Første steg må alltid være å avlaste dem.</span>
+        <span class="lang-en">Identifying the most helpful people and giving them even more responsibility makes things worse. The first step must always be to relieve them.</span>
       </li>
       <li>
-        <strong><span class="lang-no">Overbelastning av stille koblere:</span><span class="lang-en">Overloading quiet connectors:</span></strong>
-        <span class="lang-no">Å finne bedriftens mest hjelpsomme personer og gi dem enda flere oppgaver gjør vondt verre. Derfor starter vi alltid med å fjerne manuelt koordineringsarbeid fra kalenderen deres.</span>
-        <span class="lang-en">Finding a company's most helpful connectors and piling more work onto them makes things worse. That is why we always start by removing manual coordination work from their calendar.</span>
+        <strong><span class="lang-no">Rampelyset:</span><span class="lang-en">The spotlight:</span></strong>
+        <span class="lang-no">Mange quiet connectors trives og virker nettopp fordi de slipper å stå på en scene. Å gjøre dem til formelle frontfigurer kan ødelegge rollen.</span>
+        <span class="lang-en">Many quiet connectors thrive and work precisely because they are not on a stage. Turning them into formal figureheads can break the role.</span>
       </li>
       <li>
-        <strong><span class="lang-no">Goodharts lov (når et mål blir et måltall):</span><span class="lang-en">Goodhart's Law (when a measure becomes a target):</span></strong>
-        <span class="lang-no">Hvis nettverksroller gjøres til formelle KPI-er eller belønnes mekanisk, slutter samarbeidet å være ekte. Vi bruker innsikten til å støtte og avlaste, ikke til å rangere ansatte.</span>
-        <span class="lang-en">If network roles are turned into formal KPIs or rewarded mechanically, collaboration stops being authentic. We use insight to support and relieve people, never to rank employees.</span>
+        <strong><span class="lang-no">Samtykke og tillit:</span><span class="lang-en">Consent and trust:</span></strong>
+        <span class="lang-no">All kartlegging må være frivillig og åpen. Uten full tillit fra dem som deltar, har ikke innsikten noen verdi.</span>
+        <span class="lang-en">All mapping must be opt-in and transparent. Without full trust from participants, the insight has no value.</span>
+      </li>
+      <li>
+        <strong><span class="lang-no">Å lese for mye inn i dataene:</span><span class="lang-en">Reading too much into the data:</span></strong>
+        <span class="lang-no">Nettverksdata kan vise mønstre, men aldri hele mennesket. Tallene er bare et utgangspunkt for samtale og lytting.</span>
+        <span class="lang-en">Network data can show patterns, never the whole person. The numbers are only a starting point for conversation and listening.</span>
       </li>
     </ul>
 
-    <div class="nav-row-bottom">
-      <button type="button" class="inline-go" data-go="inspiration">
-        <span class="lang-no">Se Inspirasjon og designforslag →</span>
-        <span class="lang-en">See Inspiration and Design Proposals →</span>
-      </button>
-      <button type="button" class="inline-go secondary" data-go="highlights">
-        <span class="lang-no">← Tilbake til Høydepunkter</span>
-        <span class="lang-en">← Back to Highlights</span>
-      </button>
-    </div>
-  </article>
-
-  <!-- ==================== TAB 4: INSPIRATION & DESIGN PROPOSALS ==================== -->
-  <article id="inspiration" data-panel hidden>
     <h2>
-      <span class="lang-no">Fire inspirasjonskilder</span>
-      <span class="lang-en">Four Benchmark Inspirations</span>
-    </h2>
-    <p class="strong-lead">
-      <span class="lang-no">For å unngå å fremstå som et tradisjonelt og kryptisk IT-konsulenthus henter vi inspirasjon fra fire miljøer som forener menneskesentrert ledelse, høy designkvalitet og operativ gjennomføring.</span>
-      <span class="lang-en">To avoid sounding or looking like a generic, cryptic IT consultancy, our working model and visual direction draw directly from four benchmark organizations bridging human-centered leadership, high-craft design, and embedded operational execution.</span>
-    </p>
-
-    <div class="champ-grid">
-      <div class="champ-card">
-        <div class="champ-role">
-          <span class="lang-no">Menneskesentrert helhet</span>
-          <span class="lang-en">Human-Centric Design for the Whole Human</span>
-        </div>
-        <h3>We Are Human (Oslo / London)</h3>
-        <p>
-          <span class="lang-no">Kompasset for hvordan teknologi og verktøy designes for hele mennesket. Teknologi skal løfte folk og gi dem mer handlingsrom, aldri brukes til topptung kontroll eller overvåking.</span>
-          <span class="lang-en">Our compass for designing technology and tools for the whole human being. Technology should elevate people and expand their agency, never serve as top-down surveillance.</span>
-        </p>
-      </div>
-
-      <div class="champ-card">
-        <div class="champ-role">
-          <span class="lang-no">Produktstudio-presisjon og ukryptisk språk</span>
-          <span class="lang-en">Product Studio Precision &amp; Un-Cryptic Clarity</span>
-        </div>
-        <h3>Bakken &amp; Bæck + Work &amp; Co</h3>
-        <p>
-          <span class="lang-no">Standarden for enkle, intuitive arbeidsflater, klart språk uten konsulentsjargong, og seniorer som sitter direkte i designet og koden uten mellomledere som filtrerer arbeidet.</span>
-          <span class="lang-en">The standard for calm, intuitive interfaces, plain language without consulting jargon, and senior builders working directly in design and code without middle layers.</span>
-        </p>
-      </div>
-
-      <div class="champ-card">
-        <div class="champ-role">
-          <span class="lang-no">Operativ gjennomføring i komplekse prosjekter</span>
-          <span class="lang-en">Forward Deployed Engineering</span>
-        </div>
-        <h3>Palantir (Forward Deployed Engineering)</h3>
-        <p>
-          <span class="lang-no">Arbeidsmetoden for å gå rett inn i komplekse prosjekter, samle spredt informasjon fra ERP, filer og e-post, og bygge konkrete arbeidsverktøy tett på driften, kombinert hos oss med varm menneskelig design.</span>
-          <span class="lang-en">The model of embedding directly inside complex projects to unify scattered ERP systems, files, and inboxes into live operational tools, paired here with warm human-centered design.</span>
-        </p>
-      </div>
-
-      <div class="champ-card">
-        <div class="champ-role">
-          <span class="lang-no">Menneskesentrert ledertrening og flyt</span>
-          <span class="lang-en">Human-Centered Coaching &amp; Friction Removal</span>
-        </div>
-        <h3>SYPartners + The Ready</h3>
-        <p>
-          <span class="lang-no">Metodikken for å trene nøkkelpersoner i nye arbeidsmåter, fjerne unødvendig friksjon i hverdagen, og frigjøre kapasitet slik at ledere får overskudd til å ta vare på folkene sine.</span>
-          <span class="lang-en">The methodology for coaching key leaders in new habits, stripping away everyday workflow friction, and freeing capacity so leaders have bandwidth to care for their people.</span>
-        </p>
-      </div>
-    </div>
-
-    <h2>
-      <span class="lang-no">Interaktive visuelle designforslag</span>
-      <span class="lang-en">Interactive Visual Design Proposals</span>
+      <span class="lang-no">Hvem dette er for, hvem vi er, og hva som kreves</span>
+      <span class="lang-en">Who it is for, who we are, and what it takes</span>
     </h2>
     <p>
-      <span class="lang-no">Klikk på et av forslagene under (eller bruk velgeren øverst på siden) for å endre typografi, fargepalett, rammer og visuell karakter på hele nettsiden i sanntid.</span>
-      <span class="lang-en">Click any proposal card below (or use the switcher in the top bar) to restyle typography, palette, borders, and surface character across the entire website live.</span>
+      <span class="lang-no"><strong>Hvem dette er for:</strong> Ledere, forskere og fagfeller i kunnskapsintensive organisasjoner og vekstbedrifter som kjenner igjen fenomenet, og som er nysgjerrige på hvordan man kan observere og ta vare på de stillferdige koblerne i egne miljøer.</span>
+      <span class="lang-en"><strong>Who it is for:</strong> Leaders, researchers and peers in knowledge-intensive organisations and growing companies who recognise this phenomenon and are curious about how to observe and care for quiet connectors in their own environments.</span>
+    </p>
+    <p>
+      <span class="lang-no"><strong>Hvem vi er:</strong> Et tverrfaglig initiativ med bakgrunn fra forretningsstrategi, datavitenskap, idrettspsykologi og organisasjonsforskning, drevet av nysgjerrighet på hva som faktisk får team til å fungere over tid.</span>
+      <span class="lang-en"><strong>Who we are:</strong> A cross-disciplinary initiative bringing together business strategy, data science, sports psychology and organisational research, driven by curiosity about what actually makes teams work over time.</span>
+    </p>
+    <p>
+      <span class="lang-no"><strong>Hva som kreves:</strong> Tålmodighet til å følge et miljø over 12 til 24 måneder, åpenhet rundt både funn og feilskjær, og respekt for at menneskelige relasjoner ikke kan reduseres til et måltall.</span>
+      <span class="lang-en"><strong>What it takes:</strong> Patience to follow an environment over 12-24 months, honesty about both findings and missteps, and respect for the fact that human relationships cannot be reduced to a KPI.</span>
     </p>
 
-    <div class="prop-cards">
-      <!-- Proposal 01 -->
-      <div class="prop-card active-prop" data-proposal-card="editorial" data-set-proposal="editorial">
-        <div class="prop-head">
-          <div>
-            <h3>
-              <span class="lang-no">Forslag 01: Warm Editorial</span>
-              <span class="lang-en">Proposal 01: Warm Editorial</span>
-            </h3>
-            <div class="prop-sub">
-              <span class="lang-no">Inspirert av We Are Human + SYPartners · Aktiv standard</span>
-              <span class="lang-en">Inspired by We Are Human + SYPartners · Active default</span>
-            </div>
-          </div>
-          <button type="button" class="prop-apply" data-set-proposal="editorial">
-            <span class="lang-no">Aktiv retning</span>
-            <span class="lang-en">Active direction</span>
-          </button>
-        </div>
-        <p style="font-size:.91rem;margin:0;max-width:none;">
-          <span class="lang-no">Varm naturpapir-bakgrunn (#FAF9F6), redaksjonelle serif-overskrifter (Newsreader), dyp skoggrønn (#1E5643) og varm terrakotta (#A64B2A). Skaper umiddelbar tillit hos eiere, daglige ledere og fagfolk som ønsker en menneskelig samarbeidspartner.</span>
-          <span class="lang-en">Warm off-white paper (#FAF9F6), editorial serif headings (Newsreader), deep forest green (#1E5643), and warm terracotta (#A64B2A) accents. Builds immediate trust with owners, CEOs, and team leads looking for a grounded, human partner.</span>
-        </p>
-        <div class="prop-specs">
-          <div class="spec-item">
-            <b><span class="lang-no">Typografi</span><span class="lang-en">Typography</span></b>
-            <span>Newsreader + Inter</span>
-          </div>
-          <div class="spec-item">
-            <b><span class="lang-no">Fargepalett</span><span class="lang-en">Color Tokens</span></b>
-            <span>#FAF9F6 · #1E5643 · #A64B2A</span>
-            <div class="swatch-row">
-              <span class="swatch" style="background:#FAF9F6"></span>
-              <span class="swatch" style="background:#1E5643"></span>
-              <span class="swatch" style="background:#A64B2A"></span>
-            </div>
-          </div>
-          <div class="spec-item">
-            <b><span class="lang-no">Passer best for</span><span class="lang-en">Best Fit</span></b>
-            <span>
-              <span class="lang-no">Tillitsbygging, eiermøter og ledertrening.</span>
-              <span class="lang-en">Trust-first partner pitches and leadership coaching.</span>
-            </span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Proposal 02 -->
-      <div class="prop-card" data-proposal-card="studio" data-set-proposal="studio">
-        <div class="prop-head">
-          <div>
-            <h3>
-              <span class="lang-no">Forslag 02: Precision Product Studio</span>
-              <span class="lang-en">Proposal 02: Precision Product Studio</span>
-            </h3>
-            <div class="prop-sub">
-              <span class="lang-no">Inspirert av Bakken &amp; Bæck + Work &amp; Co</span>
-              <span class="lang-en">Inspired by Bakken &amp; Bæck + Work &amp; Co</span>
-            </div>
-          </div>
-          <button type="button" class="prop-apply" data-set-proposal="studio">
-            <span class="lang-no">Forhåndsvis</span>
-            <span class="lang-en">Preview direction</span>
-          </button>
-        </div>
-        <p style="font-size:.91rem;margin:0;max-width:none;">
-          <span class="lang-no">Ren gallerihvit bakgrunn (#FAFAFA), geometriske grotesk-overskrifter (Space Grotesk), koboltblå (#0057B8) og dyp sjøgrønn (#0E6B66) med skarpe hårfin-linjer. Signalerer tydelig at vi bygger moderne, gjennomarbeidede verktøy raskt.</span>
-          <span class="lang-en">Crisp gallery white canvas (#FAFAFA), geometric Space Grotesk headings, cobalt blue (#0057B8), and deep teal (#0E6B66) with clean hairline borders. Signals clearly that we build modern, high-craft tools fast.</span>
-        </p>
-        <div class="prop-specs">
-          <div class="spec-item">
-            <b><span class="lang-no">Typografi</span><span class="lang-en">Typography</span></b>
-            <span>Space Grotesk + Inter</span>
-          </div>
-          <div class="spec-item">
-            <b><span class="lang-no">Fargepalett</span><span class="lang-en">Color Tokens</span></b>
-            <span>#FAFAFA · #0057B8 · #0E6B66</span>
-            <div class="swatch-row">
-              <span class="swatch" style="background:#FAFAFA"></span>
-              <span class="swatch" style="background:#0057B8"></span>
-              <span class="swatch" style="background:#0E6B66"></span>
-            </div>
-          </div>
-          <div class="spec-item">
-            <b><span class="lang-no">Passer best for</span><span class="lang-en">Best Fit</span></b>
-            <span>
-              <span class="lang-no">Produktorienterte samarbeidspartnere og vekstbedrifter.</span>
-              <span class="lang-en">Product-minded partners and fast-moving SMEs.</span>
-            </span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Proposal 03 -->
-      <div class="prop-card" data-proposal-card="field" data-set-proposal="field">
-        <div class="prop-head">
-          <div>
-            <h3>
-              <span class="lang-no">Forslag 03: Operational Field Manual</span>
-              <span class="lang-en">Proposal 03: Operational Field Manual</span>
-            </h3>
-            <div class="prop-sub">
-              <span class="lang-no">Inspirert av Palantir Forward Deployed + The Ready</span>
-              <span class="lang-en">Inspired by Palantir Forward Deployed + The Ready</span>
-            </div>
-          </div>
-          <button type="button" class="prop-apply" data-set-proposal="field">
-            <span class="lang-no">Forhåndsvis</span>
-            <span class="lang-en">Preview direction</span>
-          </button>
-        </div>
-        <p style="font-size:.91rem;margin:0;max-width:none;">
-          <span class="lang-no">Strukturert steinbakgrunn (#F5F5F2), monospace-etiketter (IBM Plex Mono), høykontrast blekk (#18222F) og oker-aksenter (#B45309). Utstråler operativ oversikt i komplekse industri-, bygg- og maritime prosjekter.</span>
-          <span class="lang-en">Structured stone surface (#F5F5F2), monospace metadata tags (IBM Plex Mono), high-contrast ink (#18222F), and amber accents (#B45309). Communicates hands-on clarity in complex industrial, construction, and maritime projects.</span>
-        </p>
-        <div class="prop-specs">
-          <div class="spec-item">
-            <b><span class="lang-no">Typografi</span><span class="lang-en">Typography</span></b>
-            <span>IBM Plex Sans + IBM Plex Mono</span>
-          </div>
-          <div class="spec-item">
-            <b><span class="lang-no">Fargepalett</span><span class="lang-en">Color Tokens</span></b>
-            <span>#F5F5F2 · #18222F · #B45309</span>
-            <div class="swatch-row">
-              <span class="swatch" style="background:#F5F5F2"></span>
-              <span class="swatch" style="background:#18222F"></span>
-              <span class="swatch" style="background:#B45309"></span>
-            </div>
-          </div>
-          <div class="spec-item">
-            <b><span class="lang-no">Passer best for</span><span class="lang-en">Best Fit</span></b>
-            <span>
-              <span class="lang-no">Komplekse ingeniør-, bygg- og maritime leveranseprosjekter.</span>
-              <span class="lang-en">Complex engineering, construction, and maritime project leaders.</span>
-            </span>
-          </div>
-        </div>
-      </div>
-    </div>
+    <h2>
+      <span class="lang-no">Kilder og videre lesning</span>
+      <span class="lang-en">Sources and further reading</span>
+    </h2>
+    <ol class="sources">
+      <li>Sam Walker, <em>The Captain Class: The Hidden Force That Creates the World's Greatest Teams</em> (Random House, 2017). <a href="https://www.penguinrandomhouse.com/books/234538/the-captain-class-by-sam-walker/" target="_blank" rel="noopener">penguinrandomhouse.com</a></li>
+      <li>Michael Lewis, <em>Moneyball: The Art of Winning an Unfair Game</em> (W. W. Norton, 2003). <a href="https://wwnorton.com/books/Moneyball/" target="_blank" rel="noopener">wwnorton.com</a></li>
+      <li>Michael Lewis, "The No-Stats All-Star", <em>The New York Times Magazine</em> (13. februar 2009). <a href="https://www.nytimes.com/2009/02/15/magazine/15Battier-t.html" target="_blank" rel="noopener">nytimes.com</a></li>
+      <li>Michael Lewis (red.), <em>Who Is Government? The Untold Story of Public Service</em> (Riverhead Books, 2025). <a href="https://www.penguinrandomhouse.com/books/746368/who-is-government-by-michael-lewis/" target="_blank" rel="noopener">penguinrandomhouse.com</a></li>
+      <li>Rob Cross, Reb Rebele og Adam Grant, "Collaborative Overload", <em>Harvard Business Review</em> (januar-februar 2016). <a href="https://hbr.org/2016/01/collaborative-overload" target="_blank" rel="noopener">hbr.org</a></li>
+      <li>Rob Cross og Andrew Parker, <em>The Hidden Power of Social Networks</em> (Harvard Business Review Press, 2004). <a href="https://store.hbr.org/product/the-hidden-power-of-social-networks-understanding-how-work-really-gets-done-in-organizations/1682" target="_blank" rel="noopener">store.hbr.org</a></li>
+      <li>Rob Cross, Wayne Baker og Andrew Parker, "What Creates Energy in Organizations?", <em>MIT Sloan Management Review</em> (2003). <a href="https://sloanreview.mit.edu/article/what-creates-energy-in-organizations/" target="_blank" rel="noopener">sloanreview.mit.edu</a></li>
+      <li>Roderick I. Swaab, Michael Schaerer, Eric M. Anicich, Richard Ronay og Adam D. Galinsky, "The Too-Much-Talent Effect", <em>Psychological Science</em> (2014). <a href="https://journals.sagepub.com/doi/10.1177/0956797614537280" target="_blank" rel="noopener">journals.sagepub.com</a></li>
+      <li>Anita Williams Woolley, Christopher F. Chabris, Alex Pentland, Nada Hashmi og Thomas W. Malone, "Evidence for a Collective Intelligence Factor in the Performance of Human Groups", <em>Science</em> (2010). <a href="https://www.science.org/doi/10.1126/science.1193147" target="_blank" rel="noopener">science.org</a></li>
+      <li>Alex Pentland, "The New Science of Building Great Teams", <em>Harvard Business Review</em> (april 2012). <a href="https://hbr.org/2012/04/the-new-science-of-building-great-teams" target="_blank" rel="noopener">hbr.org</a></li>
+      <li>Ronald S. Burt, "Structural Holes and Good Ideas", <em>American Journal of Sociology</em> (2004). <a href="https://www.journals.uchicago.edu/doi/10.1086/421787" target="_blank" rel="noopener">journals.uchicago.edu</a></li>
+      <li>Amy C. Edmondson, <em>The Fearless Organization</em> (Wiley, 2018). <a href="https://www.wiley.com/en-us/The+Fearless+Organization-p-9781119477242" target="_blank" rel="noopener">wiley.com</a></li>
+      <li>Sean O'Connor og Michael Cavanagh, "The coaching ripple effect: The effects of developmental coaching on wellbeing across organisational networks", <em>Psychology of Well-Being</em> (2013). <a href="https://ses.library.usyd.edu.au/handle/2123/9387" target="_blank" rel="noopener">ses.library.usyd.edu.au</a></li>
+      <li>Giamos et al., "Systemic effects of leadership coaching in organizational networks", <em>Consulting Psychology Journal</em> (2024). <a href="https://psycnet.apa.org/" target="_blank" rel="noopener">psycnet.apa.org</a></li>
+      <li>University of Missouri Trulaske College of Business, forskning på uformelt lederskap som kontinuerlig gis av kolleger. <a href="https://business.missouri.edu/" target="_blank" rel="noopener">business.missouri.edu</a></li>
+      <li>Gain Line Analytics, forskning på lagkohesjon og relasjonelle forbindelser i lagidrett. <a href="https://gainlineanalytics.com/" target="_blank" rel="noopener">gainlineanalytics.com</a></li>
+      <li>MIT NANDA / Sloan, studie av AI-piloter og organisatorisk adopsjon (2025). <a href="https://mitsloan.mit.edu/" target="_blank" rel="noopener">mitsloan.mit.edu</a></li>
+      <li>European Union Artificial Intelligence Act (Regulation (EU) 2024/1689), forbud mot følelsesgjenkjenning på arbeidsplassen (Artikkel 5). <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" target="_blank" rel="noopener">eur-lex.europa.eu</a></li>
+      <li>Operators (Norge), kobling mellom prestasjonskultur i toppidrett og næringsliv. <a href="https://www.operators.no/" target="_blank" rel="noopener">operators.no</a></li>
+      <li>Sid Lowe, "Carles Puyol: Barcelona's guardian angel", <em>The Guardian</em> (2014). <a href="https://www.theguardian.com/football" target="_blank" rel="noopener">theguardian.com</a></li>
+      <li>UEFA Champions League Final 2011, Eric Abidal løfter trofeet i kapteinsbindet etter gest fra Carles Puyol. <a href="https://www.uefa.com/uefachampionsleague/" target="_blank" rel="noopener">uefa.com</a></li>
+      <li>Bill Russell og Taylor Branch, <em>Second Wind: The Memoirs of an Opinionated Man</em> (Random House, 1979). <a href="https://www.penguinrandomhouse.com/" target="_blank" rel="noopener">penguinrandomhouse.com</a></li>
+      <li>James Kerr, <em>Legacy: What the All Blacks Can Teach Us About the Business of Life</em> (Constable, 2013). <a href="https://www.littlebrown.co.uk/" target="_blank" rel="noopener">littlebrown.co.uk</a></li>
+      <li>Charles Goodhart, "Problems of Monetary Management: The U.K. Experience" (Goodharts lov, 1975). <a href="https://link.springer.com/chapter/10.1007/978-1-349-17295-5_4" target="_blank" rel="noopener">link.springer.com</a></li>
+    </ol>
 
     <div class="nav-row-bottom">
-      <button type="button" class="inline-go" data-go="method">
-        <span class="lang-no">← Tilbake til Prosjektstyring og arbeidsflyt</span>
-        <span class="lang-en">← Back to Project Management and Workflow</span>
+      <button type="button" class="inline-go" data-go="highlights">
+        <span class="lang-no">← Tilbake til Del 1: Konseptets høydepunkter</span>
+        <span class="lang-en">← Back to Part 1: Concept Highlights</span>
       </button>
     </div>
   </article>
@@ -1767,88 +981,33 @@ footer.foot{
   <!-- FOOTER -->
   <footer class="foot">
     <div class="lang-no">
-      <strong>Quiet Connectors · Prosjektstyring og arbeidsflyt · Niels Bjønness · 2026</strong><br>
-      Kilder og forskningsgrunnlag: Cross, Rebele &amp; Grant (<em>Harvard Business Review</em>, Collaborative Overload, 2016); Sam Walker (<em>The Captain Class</em>, 2017); Michael Lewis (<em>Moneyball</em>, 2003); Amy Edmondson (<em>The Fearless Organization</em>, 2018); Ronald S. Burt (<em>Structural Holes and Good Ideas</em>, 2004); Alex Pentland (MIT Human Dynamics Lab / <em>HBR</em>, 2012); Lundin &amp; Soderholm (<em>Scandinavian Journal of Management</em>, 1995); Project Management Institute (PMI, <em>Pulse of the Profession</em>); Bent Flyvbjerg (Oxford, <em>How Big Things Get Done</em>); McKinsey &amp; Company; O'Connor &amp; Cavanagh (Coaching Ripple Effect, 2013); Wolters Kluwer (EU AI Act).
+      <strong>Quiet Connectors · Niels Bjønness · November 2026</strong><br>
+      En åpen utforskning av de stillferdige hverdagsheltene i team og organisasjoner.
     </div>
     <div class="lang-en">
-      <strong>Quiet Connectors · Project Management and Workflow · Niels Bjønness · 2026</strong><br>
-      Research &amp; Sources: Cross, Rebele &amp; Grant (<em>Harvard Business Review</em>, Collaborative Overload, 2016); Sam Walker (<em>The Captain Class</em>, 2017); Michael Lewis (<em>Moneyball</em>, 2003); Amy Edmondson (<em>The Fearless Organization</em>, 2018); Ronald S. Burt (<em>Structural Holes and Good Ideas</em>, 2004); Alex Pentland (MIT Human Dynamics Lab / <em>HBR</em>, 2012); Lundin &amp; Soderholm (<em>Scandinavian Journal of Management</em>, 1995); Project Management Institute (PMI, <em>Pulse of the Profession</em>); Bent Flyvbjerg (Oxford, <em>How Big Things Get Done</em>); McKinsey &amp; Company; O'Connor &amp; Cavanagh (Coaching Ripple Effect, 2013); Wolters Kluwer (EU AI Act).
+      <strong>Quiet Connectors · Niels Bjønness · November 2026</strong><br>
+      An open exploration of the quiet everyday heroes inside teams and organisations.
     </div>
   </footer>
+
 </div>
 
 <script>
 (function(){
   var root = document.documentElement;
-  var views = ["method", "highlights", "essay", "inspiration"];
+  var themeBtn = document.getElementById("themeToggle");
   var panels = document.querySelectorAll("[data-panel]");
   var navButtons = document.querySelectorAll("nav.tabs button");
-
-  var svgCopy = {
-    no: {
-      techTitle: "Det tekniske",
-      tech1: "Samle inn",
-      tech2: "Strukturere",
-      tech3: "Modellere",
-      tech4: "Bygge verktøy",
-      humanTitle: "Det menneskelige",
-      human1: "Forstå",
-      human2: "Kommunisere",
-      human3: "Tenke nytt",
-      human4: "Trene",
-      center: "Teamet + Fagansvarlig",
-      topArc: "Bedre verktøy",
-      bottomArc: "Mer bruk og forståelse",
-      pageTitle: "Bedre flyt i komplekse prosjekter gir mer tid til folkene | Quiet Connectors"
-    },
-    en: {
-      techTitle: "The Technical",
-      tech1: "Collect",
-      tech2: "Structure",
-      tech3: "Model",
-      tech4: "Build tools",
-      humanTitle: "The Human",
-      human1: "Understand",
-      human2: "Communicate",
-      human3: "Rethink",
-      human4: "Train",
-      center: "Team + Domain Lead",
-      topArc: "Better tools",
-      bottomArc: "More use and understanding",
-      pageTitle: "Better flow in complex projects gives more time for the people | Quiet Connectors"
-    }
-  };
+  var views = ["highlights", "article"];
 
   function setLang(lang) {
     if (lang !== "no" && lang !== "en") lang = "no";
     root.setAttribute("lang", lang);
     root.setAttribute("data-lang", lang);
-    try { localStorage.setItem("qc_lang", lang); } catch (e) {}
+    try { localStorage.setItem("qc_pure_lang", lang); } catch (e) {}
 
     document.querySelectorAll("[data-set-lang]").forEach(function(btn){
       btn.setAttribute("aria-pressed", btn.dataset.setLang === lang ? "true" : "false");
-    });
-
-    var dict = svgCopy[lang];
-    document.title = dict.pageTitle;
-    var map = {
-      "svg-tech-title": dict.techTitle,
-      "svg-tech-1": dict.tech1,
-      "svg-tech-2": dict.tech2,
-      "svg-tech-3": dict.tech3,
-      "svg-tech-4": dict.tech4,
-      "svg-human-title": dict.humanTitle,
-      "svg-human-1": dict.human1,
-      "svg-human-2": dict.human2,
-      "svg-human-3": dict.human3,
-      "svg-human-4": dict.human4,
-      "svg-center": dict.center,
-      "svg-top-arc": dict.topArc,
-      "svg-bottom-arc": dict.bottomArc
-    };
-    Object.keys(map).forEach(function(id){
-      var el = document.getElementById(id);
-      if (el) el.textContent = map[id];
     });
   }
 
@@ -1859,7 +1018,7 @@ footer.foot{
   });
 
   function showView(id, scroll) {
-    if (views.indexOf(id) < 0) id = "method";
+    if (views.indexOf(id) < 0) id = "highlights";
     panels.forEach(function(p){ p.hidden = (p.id !== id); });
     navButtons.forEach(function(b){
       b.setAttribute("aria-pressed", b.dataset.view === id ? "true" : "false");
@@ -1888,58 +1047,25 @@ footer.foot{
     showView(location.hash.slice(1), true);
   });
 
-  var validProposals = ["editorial", "studio", "field"];
-  function setProposal(prop) {
-    if (validProposals.indexOf(prop) < 0) prop = "editorial";
-    root.setAttribute("data-proposal", prop);
-    try { localStorage.setItem("qc_proposal", prop); } catch (e) {}
-
-    document.querySelectorAll(".prop-btn").forEach(function(btn){
-      btn.setAttribute("aria-pressed", btn.dataset.setProposal === prop ? "true" : "false");
-    });
-
-    document.querySelectorAll("[data-proposal-card]").forEach(function(card){
-      var isMatch = card.dataset.proposalCard === prop;
-      card.classList.toggle("active-prop", isMatch);
-      var applyBtn = card.querySelector(".prop-apply");
-      if (applyBtn) {
-        applyBtn.innerHTML = isMatch
-          ? '<span class="lang-no">Aktiv retning</span><span class="lang-en">Active direction</span>'
-          : '<span class="lang-no">Forhåndsvis</span><span class="lang-en">Preview direction</span>';
-      }
-    });
-  }
-
-  document.querySelectorAll("[data-set-proposal]").forEach(function(el){
-    el.addEventListener("click", function(e){
-      e.stopPropagation();
-      setProposal(el.dataset.setProposal);
-    });
-  });
-
-  var themeBtn = document.getElementById("themeToggle");
   themeBtn.addEventListener("click", function(){
     var cur = root.getAttribute("data-theme");
     var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
     var next = (cur === "dark" || (!cur && prefersDark)) ? "light" : "dark";
     root.setAttribute("data-theme", next);
-    try { localStorage.setItem("qc_theme", next); } catch (e) {}
+    try { localStorage.setItem("qc_pure_theme", next); } catch (e) {}
   });
 
   var savedLang = "no";
-  var savedProp = "editorial";
   var savedTheme = null;
   try {
-    savedLang = localStorage.getItem("qc_lang") || "no";
-    savedProp = localStorage.getItem("qc_proposal") || "editorial";
-    savedTheme = localStorage.getItem("qc_theme");
+    savedLang = localStorage.getItem("qc_pure_lang") || "no";
+    savedTheme = localStorage.getItem("qc_pure_theme");
   } catch (e) {}
 
   if (savedTheme === "light" || savedTheme === "dark") {
     root.setAttribute("data-theme", savedTheme);
   }
   setLang(savedLang);
-  setProposal(savedProp);
   showView(location.hash.slice(1), false);
 })();
 </script>
